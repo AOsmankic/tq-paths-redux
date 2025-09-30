@@ -1,0 +1,4 @@
+particleEffectNames,Records\Effects\Earth\343_StoneFormFX.dbr,
+meshEffectNames,Records\Effects\Earth\343_StoneformFXMesh.dbr,
+Class,FxPak,
+templateName,database\Templates\FxPak.tpl,

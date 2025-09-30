@@ -1,0 +1,4 @@
+particleEffectNames,Records\Effects\Default\DamageIndicationFX\DmgDuration_ConfusionFX01.dbr,
+FileDescription,Confusion damage over time,
+particleEffectAttachPoints,HeadEffect,
+templateName,database\Templates\CharFxPak.tpl,

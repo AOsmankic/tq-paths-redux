@@ -1,0 +1,5 @@
+FileDescription,slows player and reduces total dmg,
+Class,Skill_BuffRadiusToggled,
+templateName,database\Templates\Skill_BuffRadiusToggled.tpl,
+instantCast,1,
+buffSkillName,Records\XPack\Skills\MonsterSkills\Summoning\Pets\CripplingWard_Skill_Cripple_Buff.dbr,

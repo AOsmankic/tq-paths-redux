@@ -1,0 +1,4 @@
+ActorName,Effects_Fire_EarthPet_Core02,
+Class,EffectEntity,
+templateName,database\Templates\Effect.tpl,
+effectFile,Effects\PetFX\Fire_EarthPet_Core02.pfx,

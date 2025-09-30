@@ -1,0 +1,4 @@
+particleEffectNames,records\xpack\effects\particles\skilleffects\bossskillfx\graeae_eyeglowfx.dbr,
+meshEffectNames,Records\XPack\Effects\Meshes\SkillEffects\BossSkillFX\Graeae_Eye_FXMesh.dbr,
+particleEffectAttachPoints,Eye,
+templateName,database\Templates\CharFxPak.tpl,

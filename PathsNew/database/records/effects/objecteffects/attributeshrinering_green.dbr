@@ -1,0 +1,6 @@
+disturbanceRadius,2.000000,
+Class,FxMesh,
+templateName,database\Templates\FxMesh.tpl,
+animationName,Effects\ObjectEffects\ANM\Shrine_RingActivate.anm,
+meshName,Effects\ObjectEffects\AttributeShrineRing_Green01.msh,
+speed,1.000000,

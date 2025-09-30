@@ -1,0 +1,4 @@
+ActorName,Effects_Gold_Skeleton_Orb01,
+Class,FxPak,
+templateName,database\Templates\FxPak.tpl,
+particleEffectNames,records\effects\boss effects\yaoguai_die.dbr,

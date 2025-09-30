@@ -1,0 +1,6 @@
+attachPoint,SpecialHit01,
+Class,FxMesh,
+templateName,database\Templates\FxMesh.tpl,
+disturbanceRadius,2.000000,
+meshName,Effects\MonsterFX\Telkine_Telekinisis_Orb_Red01.msh,
+speed,1.000000,

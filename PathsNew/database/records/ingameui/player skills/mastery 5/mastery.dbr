@@ -1,0 +1,7 @@
+skillName,Records\Skills\Stealth\DokkaebiMastery.dbr,
+FileDescription,Dokkaebi Mastery (trickery),
+bitmapPositionY,459,
+templateName,database\Templates\InGameUI\SkillButton.tpl,
+isCircular,1,
+bitmapPositionX,29,
+soundNameDown,Records\Sounds\SoundPak\UI\AddSkillPointPak.dbr,

@@ -1,0 +1,5 @@
+ActorName,Typhon_BonetrapGrenade,
+Class,Skill_AttackProjectileDebuf,
+templateName,database\Templates\Skill_AttackProjectileDebuf.tpl,
+buffSkillName,Records\XPack\Skills\BossSkills\SkeletalTyphon_BonetrapGrenade_Buff.dbr,
+projectileNames,Records\XPack\Effects\Boss Effects\SkeletalTyphon_BonetrapGrenade_Projectile.dbr,

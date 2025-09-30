@@ -1,0 +1,6 @@
+FileDescription,spawn,
+monsterName,records\xpack2\item\traps\chesttraps\trap_nova_gold1.dbr,
+Class,FixedItemSkill_SpawnMonster,
+templateName,database\Templates\FixedItemSkill_SpawnMonster.tpl,
+skillWarningSound,Records\Sounds\SoundPak\Decorations\SarcophagiTrapSpringPak.dbr,
+timeToLive,5.000000,

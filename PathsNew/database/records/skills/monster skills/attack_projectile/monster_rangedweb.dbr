@@ -1,0 +1,5 @@
+ActorName,HuntingMastery_Ensnare,
+Class,Skill_AttackProjectileDebuf,
+templateName,database\Templates\Skill_AttackProjectileDebuf.tpl,
+buffSkillName,Records\Skills\Monster Skills\Attack_Projectile\Monster_RangedWebBuff.dbr,
+projectileNames,Records\Effects\Hunting\SpiderNetProjectile.dbr,

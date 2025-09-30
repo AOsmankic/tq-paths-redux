@@ -1,0 +1,1075 @@
+//System Related Stuff
+
+tagMenuButton05=Paths Mod
+xtagExclusiveSkill={^y}[You can only be in one stance at a time]
+
+tagTutorialTip02Title=Welcome to Paths!
+tagTutorialTip02TextA=Thank you for trying Paths Mod, I hope you enjoy. One thing to keep in mind is that all paths have a weakness. So choose and combine wisely. Whether that weakness is low damage, fragile health, or vulnerability to a certain element. Know the Path you walk, and walk carefully.
+tagTutorialTip02TextB=
+tagTutorialTip02CaptionA=
+tagTutorialTip02CaptionB=
+tagTutorialTip02CaptionC=
+
+tagSkillHelp03=Choose your Path carefully. Once you allocate skill points in a path there's no turning back. You can {^y}(optionally){^W} choose a second and final path at level 4.
+
+tagCR_Intelligence=Increases your elemental damage, vitality damage, Mana regeneration rate, and offensive ability. Also slightly increases your defensive ability.
+tagCR_Strength=Greatly increases your physical damage on melee and ranged weapons, and slightly increases your offensive ability.
+tagCR_Dexterity=Increases poison, bleeding and piercing damage. Moderately increases your offensive ability and defensive ability.
+
+tagCStrengthIncrease=Spend one attribute point to increase your Strength.
+tagCIntelligenceIncrease=Spend one attribute point to increase your Intelligence.
+tagCDexterityIncrease=Spend one attribute point to increase your Dexterity.
+tagCHealthIncrease=Spend one attribute point to increase your Health by 5.
+tagCEnergyIncrease=Spend one attribute point to increase your Mana by 5.
+
+tagCR_BlockPercent=Percent chance that your shield will block a melee attack, absorbing some of the damage. Your shield has 100% chance to block arrows, but is still limited by the block recovery time (2 seconds for most shields).
+
+
+tagCR_FireResist=Reduces damage from Fire and Burn attacks.
+tagCR_IceResist=Reduces damage from Ice and Frostburn attacks. 
+tagCR_PoisonResist=Reduces damage from Venom and Poison attacks.
+tagCR_PierceResist=Reduces damage from Piercing attacks
+
+
+tagMasteryMessage={^D}{&I}Choose wisely...
+
+//Old Mastery Message: Choose your Path carefully. Once you allocate skill points in a path there's no turning back. You can {^y}(optionally){^W} choose a second and final path at level 8.
+
+tagCR_DefensiveAbility=Defensive ability modifies your chance to dodge melee attacks and to avoid critical hits.
+tagCR_OffensiveAbility=Offensive ability modifies your chance to hit and ability to critical hit with melee attacks.
+
+tagGameExitError=Are you sure you wish to exit Paths mod?
+
+tagSkillMasterySelect=Choose Path
+tagSkillConfirm=Confirm
+tagSkillMasteryConfirm=Confirm Path
+tagSkillUndo=Undo
+tagSkillUndoMastery=Undo Path Choice
+YouMustIncreaseMasteryLevel=You must increase your Path Level to add more points.
+FailedSkillDependancy=Requires at least one point in: {%s0}. 
+ActiveMasteriesAllowedReached=Number of Active Paths Allowed has been reached
+tagReallocateError03=You cannot remove points from your Path Level.
+tagDecreaseMasteryError=You cannot decrease your Path Level
+
+tagCR_Class=This is your class name.  It is derived from your Path choice(s).
+
+tagSkillHelp01=Click on the Path Level button in the lower left corner to increment your Path and unlock the first tier of skills.
+tagSkillHelp02=Spend all future skill points on increasing your Path to unlock new tiers of skills, or adding points to existing skills to make them more powerful.  
+
+//Lich Skills
+
+tagSkillName1001=Path of Lichdom
+tagSkillDescription1001={&I}{^S}-Path Level- Receive a unique bonus at 100
+tagSkillName1002=Ritual of Lichdom
+tagSkillDescription1002=Once this dark ritual is completed, your body dies but through use of the Rite of Thanatos your soul remains bound to your body. Major undead bonuses upon completion at Ritual level 30.
+tagSkillName1003=Skeleton Fighters
+tagSkillDescription1003=Through study of the dead, one who walks the Path of the Lich may summon skeleton underlings. {^S}Skeletons of the same level are equal, regardless of visible equipment. {^S}Cooldown:1.5
+tagSkillName1004=Skeleton Mages
+tagSkillDescription1004=Summon skeleton casters. They gain more and better spells as you increase their level. {^S}Cooldown:3.0
+tagSkillName1005=Summon Wraiths
+tagSkillDescription1005=By calling on the underworld, wraiths can be forced into the realm of the living to do your bidding. These spectres cannot kill living foes, but they can spread fear and panic while softening them for the kill. They also cannot be harmed. {^S}Cooldown:40.0
+tagSkillName1006=Wraith Dominance
+tagSkillDescription1006=By refining your control over the barrier between the living and the dead, you can summon Wraiths more often.
+tagSkillName1007=Rot Skin
+tagSkillDescription1007=You slowly rot your own skin, becoming tougher. One of the many hideous abilities of a Lich.
+tagSkillName1008=Black Hand
+tagSkillDescription1008=With an unholy ritual, you enchant your hands with the touch of death, draining the life from anyone you strike.
+tagSkillName1009=Slaying Ward
+tagSkillDescription1009=Enchant your weapon with a vile ward against living.
+tagSkillName1010=Chilling Ritae
+tagSkillDescription1010=Empower your Black Hand ritual with a Ritae that slows foes on contact.
+tagSkillName1011=Necromancer's Aura
+tagSkillDescription1011=Through mastery of the dead, you can enhance the abilities of all those around, including your minions.
+tagSkillName1012=Terror
+tagSkillDescription1012=The horror of death and decay overwhelms your foes. Any ally enchanted by Necromancer's Aura has a chance to cause dread and panic in any foe they strike.
+tagSkillName1013=Fortitude
+tagSkillDescription1013=By toughening bone and numbing flesh, those effected by your aura are more resilient.
+tagSkillName1014=Circle of Death
+tagSkillDescription1014=Place a dark ward on the ground that drains the life out of all who pass within and causes some to flee in terror. {^S}Cooldown:30.0
+tagSkillName1015=Death's Grip
+tagSkillDescription1015=Attack an enemy's very essence, putting them in a near-death state or killing them outright. {^S}Cooldown:60.0
+tagSkillName1016=Rite of Thanatos
+tagSkillDescription1016=Through an archaic rite of the death god, you bind your soul to your body in preparation for the Ritual of Lichdom. This is a painful, draining Rite that sacrifices part of your life essence to Thanatos, the god of death.
+tagSkillName1017=Unholy Blast
+tagSkillDescription1017=Focusing your dark energies, you unleash it in a burst of decaying power. {^S}Cooldown:2.5
+tagSkillName1018=Vitality Feedback
+tagSkillDescription1018=The touch of darkness causes an arc of negative energy that drains the life of enemies and feeds it to the Lich.
+tagSkillName1019=Chill of Death
+tagSkillDescription1019=Your Unholy Blasts chill your foes' souls, destroying their very essence.
+tagSkillName1020=Soul Leach
+tagSkillDescription1020=Drain the life and mana from any foe hit by Unholy Blast, pulling it into your essence to replenish yourself.
+tagSkillName1021=Bone Shard
+tagSkillDescription1021=Throw an enchanted bone shard that  carries a deadly curse, poisoning living foes and destroying undead. {^S}Cooldown:0.0
+tagSkillName1022=Fragility
+tagSkillDescription1022=Enchant thrown bone shards so they turn to dust on impact, spreading the curse in a small radius.
+tagSkillName1023=Aura of Decay
+tagSkillDescription1023=A foul energy whirls around, attacking anything that touches the caster with powerful negative energies.
+tagSkillName1024=Cursed Skull
+tagSkillDescription1024=Throw a skull that spews poison and destroys undead when an enemy comes near it. {^S}Cooldown:4.0
+tagSkillName1025=Volatility
+tagSkillDescription1025=Increase the deadliness of the poison that your Undead Skull spews, also making it harder for enemies to concentrate.
+
+tagTrap1000=Cursed Skull
+pettagSkillName01=Unholy Purge
+petSkillDescription01=Unholy Purge
+petwraith=Wraith
+petskelewar=Skeleton Fighter
+petskelemage=Skeleton Mage
+
+TagSkeleOrb=Lightning Orb
+TagSkeleFire=Fire Spray
+TagSkeleIce=Cold Blast
+TagSkeleStorm=Avalanche
+TagGhostFear=Dread
+TagGhostBlast=Spectral Strike
+TagSkeleEnchant=Arcane Power
+TagSkeleEnchantDescription=Skeleton Mages are imbued with magical power and can cast spells and fire lightning orbs from their hands.
+
+TagAttack=Attack
+
+
+//Mind skills
+
+tagSkillName1026=Path of the Mind
+tagSkillDescription1026={&I}{^S}-Path Level- Receive a unique bonus at 100
+tagSkillName1027=Dominate
+tagSkillDescription1027=Overpower nearby enemies' minds through force of will. Some enemies can resist this but will still be stunned from the struggle. {^Y}Ineffective against monsters five or more levels above you. {^S}Cooldown:20.0
+tagSkillName1028=Psionic Blast
+tagSkillDescription1028=With the force of your mind, project a burst of mental energy that stuns and disrupts your foes. {^S}Cooldown:1.2
+tagSkillName1029=Cerebral Prism
+tagSkillDescription1029=Focus your Psionic Blasts to make them much more deadly.
+tagSkillName1030=Psychic Ward
+tagSkillDescription1030=Place a deadly ward with your mind which deals % damage and lowers the resistances of enemies directly in it. {^Y}Cast again or Disband Pet to detonate the Psychic Ward. {^S}Cooldown:6.0
+tagSkillName1031=Obfuscate
+tagSkillDescription1031=Blank the minds of some enemies who may attack you, causing them to ignore your presence entirely (even as you kill them). Higher levels last longer. {^S}Cooldown:45.0
+tagSkillName1032=Mind Intrusion
+tagSkillDescription1032=Invade your enemies' minds forcefully with each Psionic Blast, disrupting skills and potentially killing living enemies.
+tagSkillName1034=Draw Mind
+tagSkillDescription1034=Your Psychic Ward pulls from your excess mental energy to detonate at even greater potency.
+tagSkillName1035=Power Flux
+tagSkillDescription1035=While Psychic Ward is on the ground, it fluctuates violently. Any foes that step on it will suffer electrical burn from the psionic feedback.
+tagSkillName1036=Empower Mind
+tagSkillDescription1036=A Disciple of the Mind can enhance their mental capabilities through practiced meditation.
+tagSkillName1037=Quicken Reflexes
+tagSkillDescription1037=A Disciple of the Mind can enhance their reflexes through practiced meditation.
+tagSkillName1038=Strengthen Body
+tagSkillDescription1038=A Disciple of the Mind can enhance their physical power through practiced meditation.
+tagSkillName1039=Draw Inner Power
+tagSkillDescription1039=Learn to pull reserves of mana and willpower from the darkest corners of your mind.
+tagSkillName1040=Focused Agility
+tagSkillDescription1040=Train your body to be quick and agile, connecting it closer to your mind.
+tagSkillName1041=Mind and Body
+tagSkillDescription1041=By joining your Mind and Body as one, you gain supernatural prowess and abilities far beyond an Unenlightened.
+tagSkillName1042=Shield Expertise
+tagSkillDescription1042=Some Disciples of the Mind train extensively with shields, learning how to use the shield as a true defensive tool rather than just a chunk of material to throw in front of an axe. {^y}Requires a Shield.
+tagSkillName1043=Mental Strike
+tagSkillDescription1043=By staying focused in battle and concentrating entirely on the best place to strike a foe, they are much less resistant to your attacks. {^y}Apply this skill to your left mouse button. Any weapon.
+tagSkillName1044=Center Power
+tagSkillDescription1044=Truely center yourself and your attacks with Mental Strike, putting all of your force and willpower into each strike, dealing tremendous damage.
+tagSkillName1045=Mend Self
+tagSkillDescription1045=Through sheer force of mind, repair your damaged body. Your mana is drained and you are vulnerable to stunning for a second after. {^S}Cooldown:20.0
+tagSkillName1046=Inner Walls
+tagSkillDescription1046=Raise mental barriers around yourself, absorbing some kinetic energy that is directed at you. {^Y}Protects against Physical and Piercing damage only. {^S}Cooldown:60.0
+tagSkillName1047=Expand Mind
+tagSkillDescription1047=Open the mind of yourself or others to reach peak abilities.
+tagSkillName1033=Kyudo
+tagSkillDescription1033=The Way of the Bow allows a dedicated archer to meditate while in battle, firing with a calm and quiet mind, launching arrows precisely, quickly, and efficiently. {^S}Additional bonuses at Kyudo level 50. {^y}Requires a Bow.
+tagSkillName1049=
+tagSkillDescription1049=
+tagSkillName1050=Stance of Calm
+tagSkillDescription1050=Empty your mind, allowing a deep sense of calm to wash over. You can block and stun those who try to hit you in melee (without the need of a shield or weapon).
+tagSkillName1051=Stance of Focus
+tagSkillDescription1051=Cast down your foes by fighting in a focused trance.
+tagSkillName1052=Stance of Vigil
+tagSkillDescription1052=Absorb and reflect damage back at enemies through force of will.
+
+tagpetorb=Psychic Ward
+orbskillname=Detonate Psychic Ward
+orbskillname2=Ward Circle
+orbskilldesc2={&I}Hint: Place a ward, then once it recharges place another one and disband it immediately for a double detonation.
+
+blankname=Mind Blank Aura
+blankdescription=Blank the minds of some enemies who may attack you, causing them to ignore your presence entirely.
+
+
+
+//Berserker Skills
+
+tagSkillName1053=Path of the Berserker
+tagSkillDescription1053={&I}{^S}-Path Level- Receive a unique bonus at 100
+tagSkillName1054=Brute Weapon Training
+tagSkillDescription1054=Choosing brutal martial weapons like axes and hammers, the Berserker perfects hand to hand destruction. {^S}Additional bonuses at Brute Weapon Training level 75. {^y}Requires Axe or Hammer type weapons.
+tagSkillName1055=Berserker Rage
+tagSkillDescription1055=By being constantly on-edge, a Berserker can fly into a frenzy when hit. {^S}Cooldown:12.0
+tagSkillName1056=Sweep
+tagSkillDescription1056=Swing wide, hitting multiple foes in front of you. {^S}Cooldown:6.0 {^y}Grants dual wield.
+tagSkillName1057=Pounce
+tagSkillDescription1057=Leap and devastate a single foe with both weapons. {^S}Cooldown:12.0  {^y}Grants dual wield.
+tagSkillName1058=Windmill
+tagSkillDescription1058=Attack nearby foes blindly, sometimes only delivering glancing blows. {^S}Cooldown:2.0 {^y}Grants dual wield.
+tagSkillName1059=Tornado
+tagSkillDescription1059=Spin madly, tearing through all nearby foes. {^S}Cooldown:24.0 {^y}Grants dual wield.
+tagSkillName1060=Battlelust
+tagSkillDescription1060=The Berserker is truely alive only while in battle.  {^y}Apply this skill to your left mouse button. Any Weapon.
+tagSkillName1061=Toughen
+tagSkillDescription1061=After years of battle, scars, and blood lost, a Berserker posesses a lot of fortitude.
+tagSkillName1062=Barbarism
+tagSkillDescription1062=There are none more savage and brutal than the Berserker. Increase physical damage through animal instinct. {^S}Additional bonuses at Barbarism level 46.
+tagSkillName1063=
+tagSkillDescription1063=
+tagSkillName1064=Regeneration
+tagSkillDescription1064=Recover health much more quickly at the cost of defensive protection and a mysterious weakness to fire.
+tagSkillName1065=Lingering Rage
+tagSkillDescription1065=Your Berserker Rage lasts longer.
+tagSkillName1066=Unfeeling
+tagSkillDescription1066=Ignore some wounds while raged.
+tagSkillName1067=Uruz Rune
+tagSkillDescription1067=Increase the survivability of yourself or allies with the symbol of the Auroch. {^S}Cooldown:6.0
+tagSkillName1068=Determination
+tagSkillDescription1068=An experienced Berserker can't be slowed down or stopped by anything, pursuing foes until the end.
+tagSkillName1069=Haste
+tagSkillDescription1069=When reckless, the Berserker can run faster, closing the distance to his foes quickly.
+tagSkillName1070=Recklessness
+tagSkillDescription1070=Sacrifice survivability for destructive power, throwing caution to the wind.
+tagSkillName1071=Double Hit
+tagSkillDescription1071=Attack your foes with both weapons.  {^Y}Apply this skill to your left mouse button. Grants dual wield.
+tagSkillName1072=Inner Beast
+tagSkillDescription1072=By connecting with one's inner beast, a Berserker and harness primal instincts and power.
+tagSkillName1073=Frenzy
+tagSkillDescription1073=Fly into a psychotic frenzy, temporarily ignoring wounds and cutting down your foes. Your armor does not protect you while frenzied. {^S}Cooldown:90.0
+tagSkillName1074=Cruel Arrows
+tagSkillDescription1074=Fashion your own savage poison-coated arrows to tear apart the target, leaving bleeding wounds for the poison to seep into. {^S}Additional bonuses at Cruel Arrows level 50. {^Y}Requires a Bow.
+tagSkillName1075=Haglaz Rune
+tagSkillDescription1075=Cast freezing ice and frost with the merciless rune of hail. The powerful rune magic is of such a primitive nature it naturally shatters any magical enchantments on your foe. {^S}Cooldown:1.0
+tagSkillName1076=Resolute Stance
+tagSkillDescription1076=Through trained determination, you can ignore your foes' attempts to hinder you.
+tagSkillName1077=Berserker Stance
+tagSkillDescription1077=Take the stance of the Berserker, becoming an engine of destruction but opening yourself to attacks.
+tagSkillName1078=Aggressive Stance
+tagSkillDescription1078=Disregard your own safety to destroy your foes.
+
+
+
+//Tartarus Skills
+
+tagSkillName1079=Path of Tartarus
+tagSkillDescription1079={&I}{^S}-Path Level- Receive a unique bonus at 100
+tagSkillName1080=Summon Reaper
+tagSkillDescription1080=Call a huge powerful demon to serve your will for as long as you can maintain control. {^Y}Once the Reaper breaks free, it will attack and even pursue you. {^S}Cooldown:300.0
+tagSkillName1081=Summon Bodyguards
+tagSkillDescription1081=Call demonic bodyguards from the realm of Tartarus to defend you and slay your enemies. Your Bodyguards are eternally loyal and will not attack when defeated or Banished. {^S}Cooldown:40.0
+tagSkillName1082=Planar Breach
+tagSkillDescription1082=Break the barrier between our plane and Tartarus, unleashing burning heat, lifedraining energies, and swarms of demonic imps. {^Y}Once the gate closes, the Imps will be free to attack their former master. {^S}Cooldown:120.0
+tagSkillName1083=Tartarus Bolt
+tagSkillDescription1083=Blast foes with hellish energy that kills the living and sets all on fire. Demons are especially vulnerable. {^S}Cooldown:1.0
+tagSkillName1084=Combustion
+tagSkillDescription1084=Unleash arcs of energy that cause enemies to burst into flames and panic.
+tagSkillName1085=Demonic Healing
+tagSkillDescription1085=Your bodyguards will heal themselves by renewing their connection to Tartarus. 
+tagSkillName1086=Carapace
+tagSkillDescription1086=Turn the skin of your Demonic Bodyguards into the thick carapace of an insect, toughening them considerably.
+tagSkillName1087=Tartarus Wave
+tagSkillDescription1087=Your bodyguards gain the ability to project deadly waves of negative energy across many foes in front of them, destroying most living enemies.
+
+tagSkillName1090=Study of Summoning
+tagSkillDescription1090=Sacrifice your full learning potential to unlock the secrets of summoning demons from Tartarus. {^Y}More time spent studying reduces the sacrifice and grants an intelligence bonus.
+tagSkillName1093=Study of Destruction
+tagSkillDescription1093=Sacrifice your soul to unlock the secrets of the destructive energies of Tartarus. {^Y}More time spent studying reduces the sacrifice and grants an intelligence bonus.
+tagSkillName1094=Study of Planes
+tagSkillDescription1094=Weaken yourself to Cold and Shock damage to unlock the secrets of weakening the barrier between the planes. {^Y}More time spent studying reduces the sacrifice and grants an intelligence bonus.
+tagSkillName1095=Study of Hexes
+tagSkillDescription1095=Reduce your mana recovery to make use of dark Hexes and Curses. {^Y}More time spent studying reduces the sacrifice and grants an intelligence bonus.
+tagSkillName1096=Study of Boons
+tagSkillDescription1096=Sacrifice some of your killing power to unlock the secrets of Demonic Boons. {^Y}More time spent studying reduces the sacrifice and grants an intelligence bonus.
+
+tagSkillName1097=Boon of Scales
+tagSkillDescription1097=Gain demonic scales to protect you from harm. {^Y}Absorbs Fire damage. {^S}Cooldown:120.0
+tagSkillName1098=Boon of Swine
+tagSkillDescription1098=Gain dark power and fortitude. {^Y}Absorbs all types of damage. {^S}Cooldown:120.0
+tagSkillName1099=Hades' Energy
+tagSkillDescription1099=Unleash an orb of negative energy that explodes on impact. {^S}Cooldown:2.0
+tagSkillName1100=Hex of Paralysis
+tagSkillDescription1100=Curse a foe with paralysis. Any foes who touch the cursed enemy become hexed as well. {^S}Cooldown:8.0
+tagSkillName1101=Fountain of Decay
+tagSkillDescription1101=Punch a hole in the barrier between Tartarus and our world, spilling decaying energy.
+tagSkillName1102=Demonic Pact
+tagSkillDescription1102=Displace yourself into Tartarus, harnessing the infernal energy to heal your flesh. When you return to the world of the living, your next hit steals life. {^S}Cooldown:7.0 {^Y}Requires a Melee weapon.
+tagSkillName1103=Torment
+tagSkillDescription1103=Punish your foes with waves of heat that slow them down and burn them badly. {^S}Cooldown:0.0
+tagSkillName1104=Planar Weapon
+tagSkillDescription1104=Enchant your weapon with demonic energy by sending it partially into Tartarus. {^y}Any weapon.
+
+tagSkillName1088=Agony
+tagSkillDescription1088=Torture your foes with burning agony, rooting them in the spot and making it impossible to aim for several seconds.
+tagSkillName1089=Dark Fervor
+tagSkillDescription1089=Through spirited devotion to Tartarus gain unnatural physical abilities. {^S}Additional bonuses at Dark Fervor level 50.
+tagSkillName1091=Boon of the Goat
+tagSkillDescription1091=Invoking the dark name of Baphomet grants dark, supernatural abilities. {^S}Cooldown:120.0
+tagSkillName1092=
+tagSkillDescription1092=
+
+tagPetDemonBodyguard=Demon Bodyguard
+tagreaperpet=Reaper
+taggatewaypet=Gateway to Tartarus
+tagimppet=Imp
+
+taggateaura=Planar Vortex
+taggatesummon=Planar Breach
+taggatecollapse=Gate Collapse
+
+
+//Venefici Skills
+
+tagSkillName1105=Path of the Venefici
+tagSkillDescription1105={&I}{^S}-Path Level- Receive a unique bonus at 100
+tagSkillName1106=Harness Mana
+tagSkillDescription1106=Channel the power of the universe into your body for use in spellcasting.
+tagSkillName1107=Charge
+tagSkillDescription1107=You bind yourself to your inner energies, connecting spirit and body.
+tagSkillName1108=Drain
+tagSkillDescription1108=Draw mana from anyone who hits you. The trauma of this process can stun them.
+tagSkillName1109=Evulse
+tagSkillDescription1109=Send out an arc of power that rips the target towards you if they can't keep their footing. {^S}Cooldown:16.0
+tagSkillName1110=Potency
+tagSkillDescription1110=Add energetic feedback to Evulse, sending a shockwave out from the target.
+tagSkillName1111=Particle Burst
+tagSkillDescription1111=Create a burst of energy that tears through all nearby foes.  {^S}Cooldown:1.0
+tagSkillName1112=Charge Particles
+tagSkillDescription1112=Your Particle Bursts tear through foes' very essence.
+tagSkillName1113=Rending Energies
+tagSkillDescription1113=Increase the inertia of the Particle Burst energy, hitting with even more force.
+tagSkillName1114=Power Barrier
+tagSkillDescription1114=Through intense, consistent focus, the Veneficus is protected from harmful energies. {^Y}Absorbs all types of damage.
+tagSkillName1115=Kinetic Protection
+tagSkillDescription1115=Slow down fast-moving attacks such as spears and arrows so they are much less dangerous. Strong brute weaponry like clubs and axes are uneffected.
+tagSkillName1116=Restoration
+tagSkillDescription1116=Through strength of will alone a Veneficus can mend their own flesh and bone. By refining this technique a Venefici can become nearly immortal for several seconds. {^S}Cooldown:60.0
+tagSkillName1117=Transfer
+tagSkillDescription1117=Infuse your mana into an ally to assist them.
+tagSkillName1118=Sight Beyond
+tagSkillDescription1118=With sharp focus of mind, the Venefici were able to perform superhuman feats.
+tagSkillName1119=Power Echo
+tagSkillDescription1119=By freeing your mind of its mental shackles, a Veneficus can absorb the energy of attacks or avoid them altogether.
+tagSkillName1120=Awareness of Energy
+tagSkillDescription1120=As the Veneficus travels deeper into their own mind, they can unlock more and more of their inner energies.
+tagSkillName1121=Solid Body
+tagSkillDescription1121=Brace your physical body against harm, binding yourself together with pure energy.
+tagSkillName1122=Focus of Will
+tagSkillDescription1122=The potency of a Veneficus' willpower resonates not only within, but to others as well. {^Y}Absorbs all types of damage.
+tagSkillName1123=Tenacity
+tagSkillDescription1123=Through sheer determination, the Veneficus can ignore some bodily harm. This powerful resolve toughens nearby allies as well.
+tagSkillName1124=Filler
+tagSkillDescription1124=Filler
+tagSkillName1125=Feedback
+tagSkillDescription1125=Your Dark Spheres lash out randomly after each foe they hit.
+tagSkillName1126=Dark Sphere
+tagSkillDescription1126=Launch a slow-moving sphere that tears apart any foes who are unlucky enough to get hit by it. {^S}Cooldown:1.5
+tagSkillName1127=Energy Rift
+tagSkillDescription1127=Open a rift in the fabric of the universe, rending the earth below and tearing foes apart. Allies are protected by the Veneficus' will. {^S}Cooldown:35.0 
+tagSkillName1128=Slam
+tagSkillDescription1128=Your hurled Bolts of Force hit harder and have a chance of stunning.
+tagSkillName1129=Force Javelin
+tagSkillDescription1129=Hurl bolts of force that can shatter your enemies. {^S}Cooldown:0.0
+tagSkillName1130=Shield of Will
+tagSkillDescription1130=Through force of will, protect yourself for a mere second, sending damage back at your enemies. {^Y}Absorbs all types of damage. {^S}Cooldown:6.0
+
+petrift=Energy Rift
+petriftskill=Open Rift
+
+
+
+//Dokkaebi Skills
+
+tagSkillName1131=Path of the Dokkaebi
+tagSkillDescription1131={&I}{^S}-Path Level- Receive a unique bonus at 100
+tagSkillName1132=Taunt
+tagSkillDescription1132=Tease and mock your foes into chasing you, slowing them down and making them easier targets. {^y}Apply this skill to your left mouse button. Any weapon.
+tagSkillName1133=Humiliate
+tagSkillDescription1133=Cause the enemies you taunt to be demoralized, attacking with much less strength.
+tagSkillName1134=Goblin's Grin
+tagSkillDescription1134=Grin at your enemies, mocking their defenses with goblin magic. {^S}Cooldown:0.0
+tagSkillName1135=Goblin's Smirk
+tagSkillDescription1135=Smirk at your enemies with goblin magic, disheartening them with your confidence. {^S}Cooldown:0.0
+tagSkillName1136=Goblin's Laughter
+tagSkillDescription1136=Laugh at your enemies with goblin magic, weakening their resolve to attack you. {^S}Cooldown:0.0
+tagSkillName1137=Stance of Chollima
+tagSkillDescription1137=Named after a winged, mystical horse said to be too fast to be mounted, the Stance of Chollima allows you to sprint very fast.
+tagSkillName1138=Stance of Kumiho
+tagSkillDescription1138=Named after a many-tailed fox capable of powerful illusions and curses, the Stance of Kumiho is good for dancing around your foes and avoiding them.
+tagSkillName1139=Stance of Gwisin
+tagSkillDescription1139=Named after departed souls, ghosts, the Stance of Gwisin makes you much harder to hit, at the cost of dealing much less damage.
+tagSkillName1140=Dazzle
+tagSkillDescription1140=Unleash a blast of chaotic magic, dazzling bright light and color. Enemies suffer a variety of ailments, some deadly. {^S}Cooldown:0.0
+tagSkillName1142=Trickery
+tagSkillDescription1142=Conjure illusions to distract foes. {^S}Cooldown:9.0
+tagSkillName1143=Chaos Storm
+tagSkillDescription1143=Call on a storm of mystical nature that has chaotic effects, sometimes sending enemies into a panic, and other times rending them limb from limb. {^S}Cooldown:16.0
+tagSkillName1144=Wild Focus
+tagSkillDescription1144=Specialize in the calling of Chaos Storms, becoming able to call them more often and for less mana.
+tagSkillName1145=Rending
+tagSkillDescription1145=Any chaos storm you summon is incredibly dangerous, having a random chance of inflicting massive damage. The storm must by chance inflict the same type of damage at the same time Rending randomly gives a bonus to that damage type.
+tagSkillName1146=Dokkaebi Gamtu
+tagSkillDescription1146=The invisible "Goblin Cap" allows a follower of the Path of Dokkaebi to become invisible as well, creeping along until suddenly appearing and striking a foe, petrifying them with supernatural fright. {^Y}Requires a Melee weapon. {^S}Cooldown:6.0
+tagSkillName1147=Blinding
+tagSkillDescription1147=Strike many foes blind, causing them to miss with attacks and spells. {^S}Cooldown:15.0
+tagSkillName1148=Jiyu
+tagSkillDescription1148=Use the Earth's Milk to cure and heal yourself or friends, even protecting them from bodily harm for a short time after. {^Y}Absorbs Poison, Vitality, and Bleeding damage. {^S}Cooldown:5.0
+tagSkillName1149=Unpredictability
+tagSkillDescription1149=For a brief while, act completely unpredictable and random in your movements, making it much more difficult for enemies to hit you. {^S}Cooldown:20.0
+tagSkillName1150=Touch of Madness
+tagSkillDescription1150=Your every attack has a chance of a random mental affliction, causing madness and disruption in the enemy ranks.
+tagSkillName1151=Mudang Training
+tagSkillDescription1151=The rigid training of a shaman builds discipline and strength of mind. Shamans can defend themselves with their staves. {^Y}Requires a Staff.
+tagSkillName1152=Palms of Yul-ryeo
+tagSkillDescription1152=Focus the power of the ancient god whose rebirth created all the land, oceans, and sky.
+tagSkillName1154=Guile
+tagSkillDescription1154=With cunning, wits, and natural trickery, a follower of the Path of Dokkaebi can develop supernatural reflexes.
+tagSkillName1155=Teachings of Yuin
+tagSkillDescription1155=A ruler of a thousand years, Yuin taught the people valuable knowledge to survive in the harsh world.
+tagSkillName1141=Phantom Arrows
+tagSkillDescription1141=Cast the image of arrows flying from your bowstring. These illusions are so convincing that enemies feel like they are really getting shot with arrows. {^S}Since these are only illusions, the base damage of the bow you use does not matter, but any magical prefixes/suffixes will still be effective. {^Y}Carries all weapon enchantments and bonuses as if firing real arrows. {^S}Cooldown:0.2
+tagSkillName1156=Persistence
+tagSkillDescription1156=Whenever a Phantom Arrow hits a foe it has a chance of continuing on instead of disappearing, potentially hitting many foes.
+tagSkillName1153=
+tagSkillDescription1153=
+
+tagTrickPet=Illusion
+tagtricktaunt=Distraction
+
+//Sekhmet Skills
+
+tagSkillName1157=Path of the Sekhmet
+tagSkillDescription1157={&I}{^S}-Path Level- Receive a unique bonus at 100
+tagSkillName1158=Axe Mastery
+tagSkillDescription1158=Used to split wood, or split skulls, the axe is always effective. Easy to use, but the axe requires both strength and finese to master. {^S}Additional bonuses at Axe Mastery level 75.
+tagSkillName1159=Bow Mastery
+tagSkillDescription1159=An elegant weapon, the bow is nearly useless in the hands of a novice, but with careful aim and years of practice, a master can become one with the weapon. {^S}Additional bonuses at Bow Mastery level 75.
+tagSkillName1160=Hammer Mastery
+tagSkillDescription1160=The bludgeon is the most ancient weapon. It is simple, effective, and deadly. With extensive training, a master can become even more destructive. {^S}Additional bonuses at Hammer Mastery level 75.
+tagSkillName1161=Shield Mastery
+tagSkillDescription1161=A shield is a valuable defensive tool, and by perfecting its use, one can become nearly untouchable.
+tagSkillName1162=Spear Mastery
+tagSkillDescription1162=Anyone can wield a spear, but true mastery of the weapon comes only with years of practice. {^S}Additional bonuses at Spear Mastery level 75.
+tagSkillName1163=Sword Mastery
+tagSkillDescription1163=The sword is very effective in striking enemies down, but it is also a powerful defensive tool in the hands of a master. {^S}Additional bonuses at Sword Mastery level 75.
+tagSkillName1164=Chop
+tagSkillDescription1164=By chopping at your enemies' vitals, you can cut them down quickly. {^y}Apply this skill to your left mouse button. Requires an Axe.
+tagSkillName1165=Skilled Shot
+tagSkillDescription1165=Aim for vulnerable points and organs to drop your foes more quickly. Dexterity and Bow Mastery increase damage. {^y}Apply this skill to your left mouse button. Requires a Bow.
+tagSkillName1166=Bash
+tagSkillDescription1166=Swing your heavy bludgeon weapon furiously, making it very difficult for foes to concentrate. {^y}Apply this skill to your left mouse button. Requires a Bludgeon.
+tagSkillName1167=Lunge
+tagSkillDescription1167=Rush forward and thrust. You can use distance to your advantage with the spear. {^y}Apply this skill to your left mouse button. Requires a Spear.
+tagSkillName1168=Heavy Cleave
+tagSkillDescription1168=Slam your axe into a single target, eviscerating most foes in a single swing. {^S}Cooldown:12.0 {^y}Requires an Axe.
+tagSkillName1169=Power Shot
+tagSkillDescription1169=Pull back the bow string as far as it goes and unleash a powerful bolt that causes massive damage and even has a chance of piercing straight through the foe. Strength and Bow Mastery increase damage. {^S}Cooldown:5.0 {^y}Requires a Bow. 
+tagSkillName1170=Crush
+tagSkillDescription1170=Brutally smash your foes, crushing bone and rupturing organs. {^S}Cooldown:1.5 {^y}Requires a Bludgeon. 
+tagSkillName1171=Flourish
+tagSkillDescription1171=A complicated manuever only possible by masters of the spear, twirl the spear with precise stabs and cuts to attack multiple foes at once. Initially this attack cannot pierce armor but with training it can. Spear Mastery and Strength initially benefit this skill, but with higher levels of Flourish dexterity does as well.{^S}Cooldown:1.0 {^y}Requires a Spear.
+tagSkillName1172=Parry
+tagSkillDescription1172=Deflect and block your enemies attacks with your sword. {^S}Cooldown:6.0 {^y}Requires a Sword.
+tagSkillName1173=Riposte
+tagSkillDescription1173=Counter attack foes who attempt to attack you while you parry.
+tagSkillName1174=Shield Slam
+tagSkillDescription1174=Stun your foe with a quick slam of your shield. With enough force, this can kill. {^S}Cooldown:4.5
+tagSkillName1175=Lioness' Rage
+tagSkillDescription1175=Fill your heart with the bloodthirst of Sekhmet and send fire through your weapon. You will regenerate and be immune to projectiles while charging with a melee weapon. Ranged weapons have a splash radius. {^S}Cooldown:24.0 {^y}Any weapon.
+tagSkillName1176=Blessing of Ra
+tagSkillDescription1176=Call upon the blessing of your creator, Ra, the Sun God. {^Y}Grants immunity to Fire damage. {^S}Cooldown:8.0 
+tagSkillName1177=Dodge
+tagSkillDescription1177=Focus entirely on dodging for several seconds. This is more effective if you keep moving. {^S}Cooldown:7.0 
+tagSkillName1178=Block
+tagSkillDescription1178=Use your shield to deflect any incoming projectiles; from arrows to fireballs. You cannot block melee attacks while you do this. {^Y}Grants immunity to Piercing damage. {^S}Cooldown:4.0 
+tagSkillName1179=
+tagSkillDescription1179=
+tagSkillName1180=Precise Stance
+tagSkillDescription1180=Take an aimed stance, hitting only your enemies' weak points.
+tagSkillName1181=Defensive Stance
+tagSkillDescription1181=Take a cautious stance to weather a storm of attacks.
+tagSkillName1182=Offensive Stance
+tagSkillDescription1182=Take a combative stance, good for slaughtering your foes.
+
+
+
+//Khloros Skills
+
+tagSkillName1183=Path of Khloros
+tagSkillDescription1183={&I}{^S}-Path Level- Receive a unique bonus at 100
+tagSkillName1184=Pestilence
+tagSkillDescription1184=Unleash a disease that kills foes painfully. {^S}Cooldown:8.0 
+tagSkillName1185=Boils
+tagSkillDescription1185=Infected foes also suffer from terrible boils all over their bodies.
+tagSkillName1186=Poison Affinity
+tagSkillDescription1186=Add a deadly poison to your weapon and increase the effectiveness of all your poisons.
+tagSkillName1187=Death Chill
+tagSkillDescription1187=Your poisons are more effective, bringing the chill of death closer.
+tagSkillName1188=Scourge Strike
+tagSkillDescription1188=By stabbing a foe with your sword, you transfer the pale green death to them. Most foes cannot survive. {^S}Cooldown:8.0 {^Y}Requires a Sword.
+tagSkillName1189=Plague Blade
+tagSkillDescription1189=Infect many foes with poison using your sword. {^S}Cooldown:6.0 {^Y}Requires a Sword.
+tagSkillName1190=Venom Spray
+tagSkillDescription1190=Project spurts of venom at your foes over a distance, devastating living enemies. {^S}Cooldown:0.0 
+tagSkillName1191=Pale Touch
+tagSkillDescription1191=Your attacks drain and freeze the life out of foes.
+tagSkillName1192=Death's Skin
+tagSkillDescription1192=Enemies who attack you suffer from a debilitating chill.
+tagSkillName1193=Call Locust
+tagSkillDescription1193=Call a swarm of hungry insects. {^S}Cooldown:45.0 
+tagSkillName1194=Call Crows
+tagSkillDescription1194=Call a murder of crows. {^S}Cooldown:30.0 
+tagSkillName1195=Call Spiders
+tagSkillDescription1195=Call poisonous spiders. {^S}Cooldown:45.0 
+tagSkillName1196=Pale Wind
+tagSkillDescription1196=Summon the winds of Khloros to cast down living foes. {^S}Cooldown:60.0 
+tagSkillName1197=Blessing of Khloros
+tagSkillDescription1197=Protect yourself or others from the undead and poison with Khloros' Blessing. {^Y}Grants immunity to Poison damage. {^S}Cooldown:4.0
+tagSkillName1198=Rider's Blade
+tagSkillDescription1198=Enchant your blade with the Pale Rider's touch, making it ethereally light and deadly. {^S}Cooldown:35.0 {^Y}Requires a Sword.
+tagSkillName1199=Khloros' Hand
+tagSkillDescription1199=While wielding a sword, receieve some gifts of Khloros. {^Y}Requires a Sword.
+tagSkillName1200=Pale Inspiration
+tagSkillDescription1200=Increase all nearby allies' speed, health, and elemental resistance.
+tagSkillName1201=Fury of Beasts
+tagSkillDescription1201=Call upon the fury of beasts maddened by Khloros' call, enraging all nearby allies.
+tagSkillName1202=Cold Iron
+tagSkillDescription1202=Infuse the power of Cold Iron into your blade each swing, devastating some rare foes. {^Y}Assign to Left Mouse Button. Requires a Sword. 
+tagSkillName1203=Cloak of Hades
+tagSkillDescription1203=Imbue yourself with the legendary Cloak of Hades. The Cloak invisibly protects you as if you wore an (additional) suit of armor.
+tagSkillName1204=Swift Death
+tagSkillDescription1204=For a very short duration, send yourself and all allies into a supernatural frenzy.
+tagSkillName1205=Putrid Blood
+tagSkillDescription1205=Fill your veins with deadly venom, gaining a chance to unleash a cloud of rot and poison the eats away at living flesh each time an enemy is foolish enough to strike you. {^S}Cooldown:0.2 
+tagSkillName1206=Earthen Skin
+tagSkillDescription1206=Bolster allies with more toughness.
+tagSkillName1207=Planar Body
+tagSkillDescription1207=Phase yourself out of this plane slightly, making yourself hugely more resilient.
+tagSkillName1208=Worldly Bonds
+tagSkillDescription1208=Connect your spirit to this plane more potently.
+
+tagacidpet=Venom Pool
+tagcrowpet=Pale Carrion
+tagswarmpet=Pale Famine
+tagspiderpet=Pale Spider
+
+tagspiderbite={^G}Venomous Bite
+tagcrowpeck={^M}Devour
+tagswarmpassive={^L}Spread Famine
+tagswarmattack={^L}Swarm
+
+
+//Poseidon Skills
+
+xtagSkillDreamName1001=Path of Poseidon
+xtagSkillDreamDescription1001={&I}{^S}-Path Level- Receive a unique bonus at 100
+xtagSkillName1002=Blessing of Poseidon
+xtagSkillDescription1002=Gain the blessing of Poseidon. Poseidon only grants this blessing to the truely devoted and it cannot be cast on others. {^Y}Absorbs only Shock and Cold damage.
+xtagSkillName1003=Chain Lightning
+xtagSkillDescription1003=Send out a bolt of lightning that has an 80% chance to jump to another foe when it hits. Closely grouped enemies can be devastated. {^S}Cooldown:12.0
+xtagSkillName1004=Earthquake
+xtagSkillDescription1004=Poseidon was not always the god of the seas. Before he was assigned that duty, he was the god of earthquakes, called the "Earth Shaker" with his mighty trident. Summon his power and create a destructive earthquake that can topple even the strongest foes. {^S}Cooldown:180.0
+xtagSkillName1005=Earth Shaker
+xtagSkillDescription1005=Enchant your hands with the power of Poseidon, the Earth-Shaker, increasing the power of your weapons, staves and bare-handed attacks.
+xtagSkillName1006=Focus of Storms
+xtagSkillDescription1006=Further imbue yourself with the power of storms, adding lightning shock to your attacks.
+xtagSkillName1007=Focus of the Ocean
+xtagSkillDescription1007=Add a chilling magic to Earth Shaker and slows and freezes enemies.
+xtagSkillName1008=Expose
+xtagSkillDescription1008=Mystically expose foes to the elements, dehydrating and weakening them temporarily. {^S}Cooldown:16.0
+xtagSkillName1009=Horse's Endurance
+xtagSkillDescription1009=Gain the stamina and fortitude of horses.
+xtagSkillName1010=Poseidon's Favor
+xtagSkillDescription1010=Poseidon is known for, aside from oceans and earthquakes, being the god of horses. Protect yourself further with his favor.
+xtagSkillName1011=Smite
+xtagSkillDescription1011=Swing once and smite multiple foes in front of you with the power of Poseidon. {^S}Cooldown:16.0
+xtagSkillName1012=Vassal's Fervor
+xtagSkillDescription1012=Smite more efficiently, using less mana and striking more often.
+xtagSkillName1013=Falling Star
+xtagSkillDescription1013=The guide of sailors and a wonder of men, the stars can be friend or foe. Through Poseidon's will, cast down a star to smite your foes. {^S}Cooldown:240.0
+xtagSkillName1014=Stance of Antaeus
+xtagSkillDescription1014=Son of Poseidon and Gaia, Antaeus was a giant of legendary strength but because of his connection to the Gaia he was only strong while touching the ground. Heracles defeated Antaeus by lifting and crushing him. This stance is the embodiment of Antaeus. {^Y}Absorbs all types of damage.
+xtagSkillName1015=Stance of the Pindos
+xtagSkillDescription1015=Pindos are a stubborn greek horse breed reknown for their stamina and determination. This stance is the embodiment of Pindos.
+xtagSkillName1016=Stance of the Skyros
+xtagSkillDescription1016=Skyros are a fast greek horse breed that are usually used as workhorses in the mountains. This stance is the embodiment of Skyros.
+xtagSkillName1017=Storm Trident
+xtagSkillDescription1017=Launch three bolts of lightning by focusing the power of mighty ocean storms. The shock is quite powerful up close and against tightly packed groups of foes. Anyone hit has a chance of catching on fire. {^S}Cooldown:0.4
+xtagSkillName1018=Brother's Favor
+xtagSkillDescription1018=Though Poseidon commands the legendary ocean storms, true mastery of lightning is the domain of Zeus, Poseidon's brother.
+xtagSkillName1019=Reanimate Polyphemus
+xtagSkillDescription1019=Call for the service of one of Poseidon's children, the mighty Polyphemus. Blinded by Odysseus and his men, then later killed by an unnamed hero. Through total devotion to Poseidon, you can call for the ressurection of Polyphemus as your faithful servant. Polyphemus gains more and better abilities as you increase his level. {^S}Cooldown:120.0
+xtagSkillName1020=Water Prism
+xtagSkillDescription1020=Create a shield that effects friend and foe alike, disrupting projectiles badly. With more training, allow allies to move more fluidly than enemies within the shield. {^S}Cooldown:30.0
+xtagSkillName1021=Create Geyser
+xtagSkillDescription1021=Hurl a ball of magical water that burrows under the ground then erupts in a massive column that is powerful enough to shatter bones and send foes flying. {^Y}Damages friend and foe alike. {^S}Cooldown:25.0
+xtagSkillName1022=Summon Charybdis
+xtagSkillDescription1022=The fabled whirlpool appears even on land at Poseidon's call, destroying and pulling in enemies. {^S}Cooldown:30.0
+xtagSkillName1023=Tempest
+xtagSkillDescription1023=Call on a powerful storm of rain, hail, and strong winds to whirl around you for a short while. {^Y}Grants immunity to Cold damage while active. {^S}Cooldown:28.0
+xtagSkillName1024=Thunderstorm
+xtagSkillDescription1024=Raise a terrible thunderstorm to strike foes with bolts of lightning. {^S}Cooldown:40.0
+xtagSkillName1025=Tsunami
+xtagSkillDescription1025=Unleash a torrent of ocean waters to wash enemies away. {^S}Cooldown:3.0
+
+tagpetspout=Geyser
+tagskillspout=Geyser
+
+tagpetcyclops=Polyphemus
+tagclubslam=Club Slam
+tagstomp=Stomp
+tagroar=Terrifying Roar
+tagcharge=Bull Rush
+
+tagpetstorm=Storm
+tagskillbolt=Lightning Strike
+tagskillstormattack=Static Charge
+tagskilljolt=Static Discharge
+
+tagpetprism=Water Prism
+tagskillprismfriend=Water Prism on {&I}Allies
+tagskillprismfoe=Water Prism on {&I}Enemies
+tagskillprismdescription=The effects of Water Prism are upon you.
+
+tagpetwhirlpool=Charybdis
+tagwhirlpoolname=Whirlpool
+
+
+//Item Skills
+tagSkillItemName001=Lightning Reflexes
+tagSkillItemDescription001=Block every attack with your shield for a limited duration.
+tagSkillItemName002=Hope
+tagSkillItemDescription002=Through the Signet of Hope, turn the tides of fate and fully recover when you are about to die.
+
+
+//Path Descriptions
+
+tagMasteryTitle01=Berserker
+tagMasteryTitle02=Mind
+tagMasteryTitle03=Tartarus
+tagMasteryTitle04=Venefici
+tagMasteryTitle05=Dokkaebi
+tagMasteryTitle06=Sekhmet
+tagMasteryTitle07=Lichdom
+tagMasteryTitle08=Khloros
+xtagMasteryTitle09=Poseidon
+
+tagMasteryBrief01=Berserker
+tagMasteryBrief02=Mind
+tagMasteryBrief03=Tartarus
+tagMasteryBrief04=Venefici
+tagMasteryBrief05=Dokkaebi
+tagMasteryBrief06=Sekhmet
+tagMasteryBrief07=Lichdom
+tagMasteryBrief08=Khloros
+xtagMasteryBrief09=Poseidon
+
+
+
+tagMasteryDescription01={^M}{&B}Path of the Berserker{&S}{^W}{^n} Pursue a bloody goal, over the mangled bodies of slain foes and a neverending thirst for violence. {^n}{^n}{&i}Shamans, Amazonians, Barbarians, and particularly brutal Warriors are all likely followers. {&S}{^n}{^n}{&B}{^M}Strengths:{&S}{^W}{^n} -Speed and Power {^n} -High potential health {^n} -Melee AoE{^n} -Regeneration {^n} -Natural Chance to Dodge Melee {^n}{^n}{&B}{^M}Weaknesses:{&S}{^W}{^n} -Potentially fragile{^n} -Suffers from bleeding x4 longer{^n} -Natural 5% less Defensive Ability {^n}{^n}{&B}{^M}Path Level{&S}{^W}{^n} -Natural Elemental Resistance{^n} -Health Regeneration Bonus {^n} -Less strength requirement on all weapons{^n}
+
+tagMasteryDescription02={^S}{&B}Path of the Mind{&S}{^W}{^n} Join mind and body to strike accurately, dominate enemies' minds, and protect yourself. {^n}{^n}{&i}Monks, Samurai, Knights, and anyone seeking an edge in combat or magic are likely followers. {&S}{^n}{^n}{&B}{^S}Strengths:{&S}{^W} {^n} -Diversions {^n} -High Attributes {^n} -Strong Buffs{^n} -Powerful Single-Target Attack {^n}{^n}{&B}{^S}Weaknesses:{&S}{^W}{^n} -Lower armor effectiveness{^n} -Vulnerable to Vitality Damage {^n}{^n}{&B}{^S}Path Level{&S}{^W}{^n} -Bonus Attribute Points{^n} -Bonus Health and Mana {^n} -Increased Casting Speed{^n}
+
+tagMasteryDescription03={^R}{&B}Path of Tartarus{&S}{^W}{^n} Gain the powers of summoning demons, dispelling them, demonic powers, burning spells, deals with the devil, and extensions of life. {^n}{^n}{&i}Cultists, Shamans, Mages, and anyone with a dark enough soul willing to sacrifice for great power walk this Path. {&S}{^n}{^n}{&B}{^R}Strengths:{&S}{^W} {^n} -Powerful Spells {^n} -Powerful Summons {^n} -Powerful Buffs{^n} -Powerful Curses {^n}{^n}{&B}{^R}Weaknesses:{&S}{^W}{^n} -Sacrifices are painful{^n} -Vulnerable to Shock Damage {^n}{^n}{&B}{^R}Path Level{&S}{^W}{^n} -Natural Fire Resistance{^n} -Bonus Health and Mana {^n} -Reduced Damage from Demons{^n} -Reduced Freeze Duration{^n}
+
+tagMasteryDescription04={^P}{&B}Path of the Venefici{^W}{&S}{^n} Deal with magic in its purest form. Walls of force, shockwaves, beams of energy, tricks and incantations. Most of the spells require a great deal of study to unlock.{^n}{^n}{&i}This Path attracts Wizards, Sorcerers, and any manner of powerful magic users. {&S}{^n}{^n}{&B}{^P}Strengths:{&S}{^W} {^n} -Versatile Deadly Spells {^n} -Magical Enhancements {^n} -Potent Mana Recovery {^n} -Reduced Dexterity Requirement for Armor {^n} -Immune to Mana Burn {^n}{^n}{&B}{^P}Weaknesses:{&S}{^W}{^n} -Low Health{^n} -Vulnerable to Poison Damage {^n}{^n}{&B}{^P}Path Level{&S}{^W}{^n} -Bonus Intelligence and Mana {^n} -Mana and Life Leach Resistance{^n} -Natural Mana Absorption{^n}
+
+tagMasteryDescription05={^G}{&B}Path of the Dokkaebi{^W}{&S}{^n} Trick and deceive your opponents, tormenting them while staying out of reach, assaulting their senses and minds. Do not mistake this path as harmless though, many skills have a chance of painful chaotic damage.{^n}{^n}{&i}This Path attracts Shamans, Gypsies, Thieves, Spies, Illusionists, and anyone who takes delight in spreading chaos. {&S}{^n}{^n}{&B}{^G}Strengths:{&S}{^W} {^n} -Avoiding Damage {^n} -Curses and Diversions {^n} -Potent Kiting Ability {^n} -Natural 5% Dodge Melee {^n} -Lower requirement for staves. {^n}{^n}{&B}{^G}Weaknesses:{&S}{^W}{^n} -Fragile{^n} -Mediocre Damage {^n}{^n}{&B}{^G}Path Level{&S}{^W}{^n} -Bonus Health and Mana {^n} -Lower Physical Damage resistance{^n} -Natural Total Speed increase{^n}
+
+tagMasteryDescription06={^O}{&B}Path of Sekhmet{&S}{^W}{^n} Walk in the footsteps of the Lioness Sekhmet, Daughter of Ra. The Egyptian Goddess was addicted to war. {^n}{^n}{&i}This path attracts a huge variety of Warriors, Rangers, Knights, and Kensei. {&S}{^n}{^n}{&B}{^O}Strengths:{&S}{^W} {^n} -Armor More Effective {^n} -Large Health Bonus{^n} -High Damage {^n}{^n}{&B}{^O}Weaknesses:{&S}{^W}{^n} -Weak AoE{^n} -Vulnerable to Cold Damage {^n}{^n}{&B}{^O}Path Level{&S}{^W}{^n} -Small Armor Bonus{^n} -Bonus Health {^n} -Bonus Offensive and Defensive Ability{^n}
+
+tagMasteryDescription07={^A}{&B}Path of Lichdom{^W}{&S}{^n} Sacrifice in exchange for great power. Are you willing to give up your very life to become a Lich? Summoning undead, killing with a touch, and casting horrific spells are possible. {^n}{^n}{&i}Evil Warriors, Powerhungry Sorcerers, and anyone who craves immortality is lured to this path. {&S}{^n}{^n}{&B}{^A}Strengths:{&S}{^W} {^n} -Armies of Skeletons {^n} -Incredible Passive Abilities{^n} -Strong Enchantments {^n}{^n}{&B}{^A}Weaknesses:{&S}{^W}{^n} -Few skills harm Undead{^n} -Slightly lower running speed{^n} -Can never deflect projectiles{^n}{^n}{&B}{^A}Path Level{&S}{^W}{^n} -Natural Armor{^n} -Bonus Intelligence and Mana {^n} -Natural Cold Resistance{^n} -Lower % Health{^n}
+
+tagMasteryDescription08={^L}{&B}Path of Khloros{^W}{&S}{^n} Become the vessel for the fourth horseman of the apocolypse. Skills involve plague, summoning beasts of the earth, and the sword.  {^n}{^n}{&i}Messengers of Death, Plague-bringers, and any kind of sickened Warrior or Sorcerer can follow this path. {&S}{^n}{^n}{&B}{^L}Strengths:{&S}{^W} {^n} -Nearly Invincible Pets {^n} -Strong Passive Abilities{^n} -AoE {^n} -Strong vs. Physical Damage {^n} -Natural Poison Resistance {^n} -Resistance to % Life Loss {^n}{^n}{&B}{^L}Weaknesses:{&S}{^W}{^n} -Few skills harm Undead{^n} -Poor Kiting Ability {^n} -Fire Damage Vulnerability {^n}{^n}{&B}{^L}Path Level{&S}{^W}{^n} -Natural Physical Damage Resistance{^n} -Bonus Health {^n} -Lower running Speed{^n}
+
+xtagMasteryDescription09={^B}{&B}Path of Poseidon{^W}{&S}{^n} Walking this Path is to pursue becoming the Avatar of Poseidon. Powers over oceans and storms, the blessings of horses, and many skills relating to Poseidon's children are gifted to a devoted follower. {^n}{^n}{&i}Religious Warriors, Cultists, Priests, Fanatics, Sea Druids and Wizards are just a few of those who swear fealty to Poseidon. {&S}{^n}{^n}{&B}{^B}Strengths:{&S}{^W} {^n} -Very strong Pet {^n} -Incredible AoE {^n} -Strong Weapon Enchantment {^n} -Natural Resistances  {^n} -Lower Strength Requirement for all gear {^n}{^n}{&B}{^B}Weaknesses:{&S}{^W}{^n} -Vitality Damage Vulnerability{^n} -Skills are not versatile{^n} -High Mana cost for skills with small Mana pool {^n}{^n}{&B}{^B}Path Level{&S}{^W}{^n} -Fire Vulnerability that gradually changes into Fire Resistance{^n} -Bonus Health and Intelligence {^n} -Lightning, Cold, and Stun resistance{^n}
+
+//Class Combinations
+
+tagCClass01=Lich //Lichdom
+tagCClass02=Fallen // Khloros
+tagCClass03=Trickster // Dokkaebi
+tagCClass04=Warrior // Sekhmet
+tagCClass05=Veneficus // Venefici
+tagCClass06=Cultist // Tartarus
+tagCClass07=Cerebralist // Mind
+tagCClass08=Berserker // Berserker
+tagCClass09=Gatekeeper // Berserker + Lich
+tagCClass10=Thracian // Berserker + Khloros
+tagCClass11=Vandal // Berserker + Dokkaebi
+tagCClass12=Vanguard // Berserker + Sekhmet
+tagCClass13=Scythian // Berserker + Venefici
+tagCClass14=Hellthirst // Berserker + Tartarus
+tagCClass15=Fury // Berserker + Mind
+tagCClass16=Shade // Mind + Lich
+tagCClass17=Vasal // Mind + Khloros
+tagCClass18=Illusionist // Mind + Dokkaebi
+tagCClass19=Vizier // Mind + Sekhmet
+tagCClass20=Prophet // Mind + Venefici
+tagCClass21=Possessed // Mind + Tartarus
+tagCClass22=Infernalist // Tartarus + Lich
+tagCClass23=Extispicist // Tartarus + Khloros
+tagCClass24=Imp // Tartarus + Dokkaebi
+tagCClass25=Flamekeeper // Tartarus + Sekhmet
+tagCClass26=Heretic // Tartarus + Venefici
+tagCClass27=Archmage // Venefici + Lich
+tagCClass28=Harbinger // Venefici + Khloros
+tagCClass29=Shaman // Venefici + Dokkaebi
+tagCClass30=Warmage // Venefici + Sekhmet
+tagCClass31=Undead Knight // Sekhmet + Lich
+tagCClass32=Sethite // Sekhmet + Khloros
+tagCClass33=Jinn // Sekhmet + Dokkaebi
+tagCClass34=Dybbuk // Dokkaebi + Lich
+tagCClass35=Koschei // Dokkaebi + Khloros
+tagCClass36=Decayer // Lich + Khloros
+xtagCharacterClass01=Avatar // Poseidon
+xtagCharacterClass02=Leviathan // Poseidon + Berserker
+xtagCharacterClass03=Votary // Poseidon + Mind
+xtagCharacterClass04=Bathyal // Poseidon + Tartarus
+xtagCharacterClass05=Mystic // Poseidon + Venefici
+xtagCharacterClass06=Temple Guard // Poseidon + Sekhmet
+xtagCharacterClass07=Kobalos // Poseidon + Dokkaebi
+xtagCharacterClass08=Tiamati // Poseidon + Khloros
+xtagCharacterClass09=Reanimator // Poseidon + Lich
+
+
+
+
+//Item Renaming Below. +1 then +2 to skills
+
+//Berserker
+tagPrefix103=Barbarian's
+tagPrefix104=Berserker's
+
+//Mind
+tagPrefix105=Warlock's
+tagPrefix106=Fury's
+
+//Sekhmet
+tagPrefix107=Sekhmet's
+tagPrefix108=Ra's
+
+//Dokkaebi
+tagPrefix109=Fiend's
+tagPrefix110=Tormentor's
+
+//Tartarus
+tagPrefix111=Infernalist's
+tagPrefix112=Devilbringer's
+
+//Khloros
+tagPrefix113=Horseman's
+tagPrefix114=Apocalypse
+
+//Lich
+tagPrefix115=Dark
+tagPrefix116=Unholy
+
+//Venefici
+tagPrefix117=Mystical
+tagPrefix118=Veneficus'
+
+//Poseidon
+xtagPrefix031=Avatar's
+xtagPrefix032=Poseidon's
+
+
+//Corrections
+DamageBasePhysical= Physical Damage
+DamageBasePierceRatio={%.0f0}% Piercing
+DamageBonusPhysical= Bonus Physical Damage
+DefensePhysical={%.0f0}% Physical Resistance
+DamageModifierPhysical={%+.0f0}% Physical Damage
+RetaliationPhysical= Physical Damage Retaliation
+RetaliationModifierPhysical={%+.0f0}% Physical Damage Retaliation
+DefensePhysicalModifier={%+.0f0}% Physical Damage Resistance
+DamageModifierPierce={%+.0f0}% Piercing Damage
+RetaliationModifierPierce={%+.0f0}% Piercing Damage Retaliation
+DefenseStun={%.0f0}% Stun Resistance
+
+RetaliationPercentCurrentLife=% Current Life Retaliation
+RetaliationPoison= Venom Damage Retaliation
+
+
+//Missing + sign, extra plus sign, etc
+CharacterDodgePercent={%+.0f0}% Chance to Avoid Melee
+RacialBonusPercentDefense={%.0f0}% Less Damage from {%s1}
+
+
+
+//Modifier Clarification
+DefenseProtectionModifier={%+.0f0}% Armor Total
+DefenseAbsorptionModifier={%+.0f0}% Armor Absorption
+DefensePierceModifier={%+.0f0}% Piercing Resistance Modifier
+DefenseColdModifier={%+.0f0}% Cold Resistance Modifier
+DefenseFireModifier={%+.0f0}% Fire Resistance Modifier
+DefensePoisonModifier={%+.0f0}% Poison Resistance Modifier
+DefenseLifeModifier={%+.0f0}% Vitality Resistance Modifier
+DefenseStunModifier={%+.0f0}% Stun Resistance Modifier
+DefenseBlockModifier={%+.0f0}% Shield Block Modifier
+DefenseLifeLeachModifier={%+.0f0}% Life Leach Resistance Modifier
+DefenseManaLeachModifier={%+.0f0}% Spectral Resistance Modifier
+DefensePercentLifeModifier={%+.0f0}% Percent Life Loss Resistance Modifier
+DefenseBleedingModifier={%+.0f0}% Bleeding Resistance Modifier
+DefensePhysicalDurationModifier={%.0f0}% Wound Duration Reduction Modifier
+DefenseBleedingDurationModifier={%.0f0}% Bleeding Duration Reduction Modifier
+DefenseColdDurationModifier={%.0f0}% Frostburn Duration Reduction Modifier
+DefenseFireDurationModifier={%.0f0}% Burn Duration Reduction Modifier
+DefensePoisonDurationModifier={%.0f0}% Poison Duration Reduction Modifier
+DefenseLifeDurationModifier={%.0f0}% Vitality Decay Duration Reduction Modifier
+DefenseLifeLeachDurationModifier={%.0f0}% Life Leach Duration Reduction Modifier
+DefenseManaLeachDurationModifier={%.0f0}% Mana Leach Duration Reduction Modifier
+
+DamageModifierPierceRatio={%+.0f0}% Armor Piercing Ratio
+xtagDamageModifierSleep={%+.0f0}% Sleep Duration
+DamageModifierStun={%+.0f0}% Stun Duration
+
+
+//"Lower requirement" fixes
+CharacterHuntingStrengthReqReduction=-{%.0f0}% Strength Requirement for Spears & Bows
+CharacterHuntingDexterityReqReduction=-{%.0f0}% Dexterity Requirement for Spears & Bows
+CharacterHuntingIntelligenceReqReduction=-{%.0f0}% Intelligence Requirement for Spears & Bows
+CharacterStaffIntelligenceReqReduction=-{%.0f0}% Intelligence Requirement for Staves
+CharacterStaffStrengthReqReduction=-{%.0f0}% Strength Requirement for Staves
+CharacterStaffDexterityReqReduction=-{%.0f0}% Dexterity Requirement for Staves
+
+
+//Other Fixes
+DefensePercentLife={%.0f0}% Percent Life Loss Resistance
+
+DamageDurationOffensiveAbility=% Reduced Offensive Ability
+DamageDurationDefensiveAbility=% Reduced Defensive Ability
+
+DamageDurationTotalSpeed=% Slowed Total Speed
+TargetAngle={%.0f0}° Arc of Attack
+
+DefensePhysicalDuration={%.0f0}% Reduction in Wounding Duration
+DefenseBleedingDuration={%.0f0}% Reduction in Bleeding Duration
+DefenseColdDuration={%.0f0}% Reduction in Frostburn Duration
+DefenseFireDuration={%.0f0}% Reduction in Burn Duration
+DefensePoisonDuration={%.0f0}% Reduction in Poison Duration
+
+DefenseLifeDuration={%.0f0}% Reduction in Vitality Decay Duration
+DefenseLifeLeachDuration={%.0f0}% Reduction in Life Leach Duration
+DefenseManaLeachDuration={%.0f0}% Reduction in Mana Leach Duration
+
+DamagePoison= Venom Damage
+DamageModifierPoison={%+.0f0}% Venom Damage
+DamageDurationPoison= Poison Damage
+DefensePoison={%.0f0}% Poison Resistance
+
+DefenseLife={%.0f0}% Vitality Resistance
+
+tagItemHelm=Helm
+
+
+//Misc Lightning Changes
+tagCResistance04=Shock Resistance
+xtagLogitech10=Shock :  {%.0f0}%
+tagQualifyingDamageLightning=Shock
+tagCR_ElecResist=Reduces damage from Shock and Electrical Burn attacks.
+DefenseLightningModifier={%+.0f0}% Shock Resistance Modifier
+DefenseLightningDurationModifier={%.0f0}% Electrical Burn Duration Reduction Modifier
+DefenseLightningDuration={%.0f0}% Reduction in Electrical Burn Duration
+tagDamageBaseLightning= Base Shock Damage
+DamageLightning= Shock Damage
+DamageDurationLightning= Electrical Burn Damage
+DamageModifierLightning={%+.0f0}% Shock Damage
+DamageDurationModifierLightning={%+.0f0}% Electrical Burn Damage 
+RetaliationLightning= Shock Retaliation
+RetaliationDurationLightning= Electrical Burn Retaliation
+RetaliationModifierLightning={%+.0f0}% Shock Retaliation
+DefenseLightning={%.0f0}% Shock Resistance
+
+
+
+
+//Energy to Mana changes
+ManaDisplayFormat=Mana  {%d0} / {%d1} ( {%d2} Reserved)
+Mana=Mana
+ManaText={%.0f0} Mana
+ShortManaText=Mana  {%.0f0} / {%.0f1} / {%.1f2}
+SkillManaBonus={%+.1f0} Mana Transferred
+SkillPetDescriptionMana=    {%.0f0}  Mana
+ManaCost=Mana Cost
+ActiveManaCost= Active Mana Cost per Second
+CharacterMana={%+.0f0} Mana
+CharacterManaRegen={%+.1f0} Mana Regeneration per second
+CharacterEnergyAbsorptionPercent={%+.0f0}% Mana Absorption from Attacks
+CharacterManaLimitReserve={%+.0f0} Mana Reserved
+CharacterManaLimitReserveReduction=-{%.0f0}% Mana Reserved by Buffs
+CharacterManaModifier={%+.0f0}% Mana
+CharacterManaRegenModifier={%+.0f0}% Mana Regeneration
+CharacterManaLimitReserveModifier={+%.0f0}% Mana Reserve
+CharacterManaLimitReserveReductionModifier=-{%.0f0}% Mana Reserve
+SkillManaCostReduction=-{%.0f0}% Mana Cost
+DamageManaDrain=% Mana Drained
+DamageManaBurnRatio= ({%.0f0}% Mana drained causes Damage)
+DamageModifierManaBurn={%.0f0}% Mana drained causes Damage
+DamageDurationManaLeach= Mana Leach
+DamageDurationModifierManaLeach={%+.0f0}% Mana Leach 
+RetaliationDurationManaLeach= Mana Leach Retaliation
+DefenseManaLeach={%.0f0}% Mana Leach Resistance
+DefenseManaLeachDuration={%.0f0}% Reduction in Mana Leach Duration
+DefenseManaLeachModifier={%+.0f0}% Mana Resistance
+DefenseManaLeachDurationModifier={%+.0f0}% Mana Leach Duration Reduction
+tagHUDEnergyPotion=Mana Potion
+tagSkillUnusableLowMana=Mana Too Low
+tagCEnergy=Mana
+tagCR_Energy=Increases your mana pool.
+tagCR_Health=Increases your health pool.
+tagCEnergyRegen=Mana Regeneration
+tagCR_EnergyRegen=Rate at which your Mana replenishes.
+tagCResistance08=Spectral Resistance
+tagCR_SpectralResist=Reduces damage from Mana attacks such as Mana Burn and Mana Leach.
+
+tagPotionMana01=Lesser Mana Potion
+tagPotionMana02=Mana Potion
+tagPotionMana03=Greater Mana Potion
+tagPotionMana04=Grand Mana Potion
+tagPotionMana05=Superior Mana Potion
+tagPotionMana06=Divine Mana Potion
+tagPotionManaDesc01=This potion restores spent mana.
+
+tagItemThrowingKnife=Throwing Knives
+tagItemJavelin=Javelins
+
+//prefix suffix tags
+tagSuffix001=of Alertness
+tagSuffix002=of Guile
+tagSuffix003=of Reflexes
+tagSuffix004=of Dodging
+tagSuffix005=of Avoidance
+tagSuffix006=of Premonition
+tagSuffix007=of Ethereality
+
+
+//Attack Speed tags
+CharacterAttackSpeedBow={^S}Speed:  Very Slow
+CharacterAttackSpeedVerySlow={^S}Speed:  Slow
+CharacterAttackSpeedSlow={^S}Speed:  Medium
+CharacterAttackSpeedAverage={^S}Speed:  Good
+CharacterAttackSpeedFast={^S}Speed:  Fast
+CharacterAttackSpeedVeryFast={^S}Speed:  Very Fast
+
+//Fake Tags
+DefenseTaunt=-{%.0f0} Second(s) Reduced Cooldown
+DefenseConvert={%.0f0}% Percent Life Loss Resistance
+SkillCooldownReductionModifier={^S}{%.0f0}% Chance of Activating
+SkillManaCostReductionModifier={^S}{%.0f0} Second(s) Duration
+
+//Error Codes
+DamageDurationModifierOffensiveAbility={%+.0f0}% Offensive Ability ^y(Broken, please report)
+DamageDurationModifierDefensiveAbility={%+.0f0}% Defensive Ability ^y(Broken, please report)
+
+CharacterRunSpeed={%+.0f0} Movement Speed ^y(Broken, please report)
+CharacterSpellCastSpeed={%+.0f0} Casting Speed ^y(Broken, please report)
+CharacterAttackSpeed={%+.0f0} Attack Speed ^y(Broken, please report)
+
+
+DefenseFear={%.0f0}% Reduced Fear Duration (Pet/Trap Only) 
+DefenseConfusion={%.0f0}% Reduced Confusion Duration (Pet/Trap Only) 
+DamageDurationModifierOffensiveAbility={%+.0f0}% Offensive Ability ^y(Broken, please report)
+DamageDurationModifierDefensiveAbility={%+.0f0}% Defensive Ability ^y(Broken, please report)
+
+//Creature renaming
+tagMonsterName155=Cyclops
+
+
+//'Banish' related tagging
+xtagRace02=Pet
+xtagRace02P=Pets
+noTagUnknownRace=Summoned Creature
+
+tagbanpetname=Banish
+tagbanpetdescription=Banish all Summoned Creatures, whether they are hostile or not. {^Y}Certain summoned demons will anger when you attempt to banish them and will require another Banish.
+
+
+//Item renaming
+tagUArmor302=Sekhmet's Cuirass
+tagUArmor310=Acolyte's Vestment
+tagUArmor320=Harness of Rage
+tagUArmor340=Marauder Armor
+tagUArmor264=Disciple's Vestment
+tagUArmor345=Master Kai's Robe
+tagUArmor203=Seeker's Hood
+tagUArmor195=Augur's Helm
+xtagUArmor090=Cerebral Stride
+xtagUArmor033=Armor of the Mind
+xtagUArmor040=Ward of Khloros
+tagUWeapon145=Infernal Bow
+tagUWeapon260=Focusing Staff
+xtagArtifactDescription037=Orb of Serenity
+tagtartarussword=Demonic Blade
+tagUWeapon206=Mystic's Claw
+xtagUWeapon068=Poseidon's Trident
+tagUWeapon190=Primitive Club
+tagUWeapon058=Norse Buckler
+
+xtagSetNameA=Path of the Hellthirst
+xtagUArmor110=Willing Enslavement
+xtagUArmor032=Hellthirst Platemail
+xtagUArmor057=Shackles of Hades
+xtagUArmor082=Forced March
+tagWeapHell1=Axe of Tartarus
+tagWeapHell2=Axe of Titans
+
+tagUArmor378=Immortal Guard Mail
+tagUArmor230=Immortal Guard Cap
+tagUArmor165=Immortal Guard Greaves
+tagUArmor123=Immortal Guard Bracers
+tagUWeapon237=Immortal Guard Spear
+
+tagSetName020=Blessings of the Apocalypse
+tagUArmor395=Pale Vestment
+tagUArmor063=Pale Bracelets
+tagUArmor247=Pale Wreath
+tagUWeapon280=Pale Staff
+
+xtagSetName006=Lost Artifacts of the Venefici
+xtagUArmor074=Veneficus' Coils
+xtagUArmor102=Veneficus' Leggings
+xtagUArmor127=Veneficus' Crown
+xtagUArmor049=Veneficus' Robe
+xtagUWeapon082=Veneficus' Staff
+
+xtagSetName012=Raiment of the Lich
+xtagUArmor076=Lich Bracers
+xtagUArmor104=Lich Greaves
+xtagUArmor129=Lich Hood
+xtagUArmor051=Lich Robe
+xtagUWeapon084=Lich Scepter
+
+xtagSetName007=The Mind's Eye
+xtagUArmor043=Mentalist's Breastplate
+xtagUArmor121=Mentalist's Helm
+xtagUArmor097=Mentalist's Greaves
+xtagUArmor069=Mentalist's Bracers
+xtagUWeapon097=Edge of the Mind
+
+xtagSetName011=Vanguard of the Deep
+xtagUArmor042=Vanguard's Breastplate
+xtagUArmor120=Vanguard's Helm
+xtagUArmor096=Vanguard's Buskin
+xtagUArmor068=Vanguard's Gauntlets
+xtagUWeapon052=Fist of the Vanguard
+xtagUWeapon006=Shield of Poseidon
+
+xtagSetNameB=Rellegiru's Serenity
+xtagUArmor064=Sdlonyer
+xtagUArmor091=Enrubhsaw
+xtagUArmor116=Eeylak
+xtagUArmor037=Enyaj
+
+xtagSetNameC=Ward of the Argonauts
+
+xtagSetNameD=Garb of the Prophet
+
+xtagSetNameE=Lorica Segmentata
+xtagUArmor031=Cold Iron Harness
+xtagUArmor056=Cold Iron Gauntlets
+xtagUArmor081=Cold Iron Greaves
+xtagUArmor109=Cold Iron Helmet
+
+tagDyeLich=Skull Mask
+tagDyeBerserker=Bucket o Blood

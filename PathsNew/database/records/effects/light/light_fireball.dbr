@@ -1,0 +1,7 @@
+color.b,0.250000,
+radius,10.000000,
+color.r,1.000000,
+castsShadows,0,
+Class,Light,
+templateName,database\Templates\Engine\Light.tpl,
+color.g,0.750000,

@@ -1,0 +1,7 @@
+disturbanceRadius,2.000000,
+Class,FxMesh,
+templateName,database\Templates\FxMesh.tpl,
+meshName,XPack\Effects\Meshes\SkillEffects\BossSkillFX\TyphonSkel_BoneCage.msh,
+speed,1.000000,
+fadeOutTime,0.100000,
+fadeInTime,0.300000,

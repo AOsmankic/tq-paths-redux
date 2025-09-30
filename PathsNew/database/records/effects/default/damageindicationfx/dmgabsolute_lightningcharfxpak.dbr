@@ -1,0 +1,8 @@
+startSound,Records\Sounds\SoundPak\Spells\Storm\LightningBallScatterPak.dbr,
+particleEffectAttachPoints,Bone_Spine02;Bone_R_Shoulder;Bone_L_Shoulder,
+colorRed,100.000000,
+colorBlue,200.000000,
+colorGreen,150.000000,
+FileDescription,Absolute Lightning Damage,
+templateName,database\Templates\CharFxPak.tpl,
+particleEffectNames,Records\Effects\Projectiles\343_StaffFire_Low_Impact_FX.dbr,

@@ -1,0 +1,5 @@
+ActorName,Blade Fury,
+FileDescription,spear aoe,
+Class,Skill_AttackBuffRadius,
+templateName,Database\Templates\Skill_AttackBuffRadius.tpl,
+buffSkillName,Records\XPack\Skills\Dream\Expose_Buff.dbr,

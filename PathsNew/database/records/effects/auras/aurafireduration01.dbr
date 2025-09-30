@@ -1,0 +1,4 @@
+ActorName,Effects_Aura_Fire_Duration01,
+Class,EffectEntity,
+templateName,database\Templates\Effect.tpl,
+effectFile,Effects\Auras\Aura_Fire_Duration01.pfx,

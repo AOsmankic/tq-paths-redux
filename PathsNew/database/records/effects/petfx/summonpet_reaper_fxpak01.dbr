@@ -1,0 +1,6 @@
+particleEffectNames,Records\Effects\Earth\ReaperSpawnFX.dbr,
+disturbanceRadius,0.000000,
+Class,FxPak,
+templateName,database\Templates\FxPak.tpl,
+cameraShakeDuration,2.000000,
+cameraShakeAmplitude,10.000000,

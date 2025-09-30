@@ -1,0 +1,4 @@
+ActorName,Effects_Fire_Urn_Small01,
+Class,EffectEntity,
+templateName,database\Templates\Effect.tpl,
+effectFile,Effects\Fire\Fire_Urn_Small01.pfx,

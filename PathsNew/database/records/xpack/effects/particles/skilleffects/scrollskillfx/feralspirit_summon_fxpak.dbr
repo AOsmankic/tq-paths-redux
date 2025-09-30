@@ -1,0 +1,6 @@
+particleEffectNames,Records\effects\nature\feralspirit_summon_fx.dbr,
+disturbanceRadius,7.000000,
+Class,FxPak,
+templateName,database\Templates\FxPak.tpl,
+cameraShakeDuration,4.000000,
+cameraShakeAmplitude,2.500000,

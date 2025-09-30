@@ -1,0 +1,8 @@
+championChance,0.000000,
+spawnMin,1,
+championMin,0,
+spawnMax,1,
+templateName,database\Templates\ProxyPool.tpl,
+name1,Records\Creature\Monster\RumorMonsters\Greece\JG16_ArachnosRunelord_18.dbr,
+weight1,10,
+championMax,0,

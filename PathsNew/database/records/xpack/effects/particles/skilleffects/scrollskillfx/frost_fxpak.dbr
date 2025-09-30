@@ -1,0 +1,6 @@
+particleEffectNames,Records\XPack\Effects\Particles\SkillEffects\ScrollSkillFX\Frost_FX.dbr,
+disturbanceRadius,7.000000,
+Class,FxPak,
+templateName,database\Templates\FxPak.tpl,
+cameraShakeDuration,0.000000,
+cameraShakeAmplitude,0.500000,

@@ -1,0 +1,4 @@
+activateSound,Records\Sounds\SoundPak\Spells\Storm\ChainLightningtHitPak.dbr,
+Class,FxPak,
+templateName,database\Templates\FxPak.tpl,
+particleEffectNames,Records\Effects\Storm\343_ThunderBallImpact_FX01.dbr,

@@ -1,0 +1,6 @@
+FileDescription,CHANGED,
+triggerType,HitByEnemy,
+targetType,Self,
+templateName,database\Templates\SkillAutoCastController.tpl,
+chanceToRun,33,
+autoTargetRadius,1.000000,

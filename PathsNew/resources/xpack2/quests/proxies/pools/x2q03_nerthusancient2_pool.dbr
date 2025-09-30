@@ -1,0 +1,7 @@
+weight1,33,
+spawnMin,1,
+proxyPoolEquation,records\xpack2\quests\proxies\proxypoolequation_quest.dbr,
+templateName,database\Templates\ProxyPool.tpl,
+spawnMax,1,
+name1,records\xpack2\creatures\monster\bosses\ancient_forest_48.dbr,
+limit1,1,

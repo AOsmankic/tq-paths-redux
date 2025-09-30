@@ -1,0 +1,8 @@
+lifeRegenEquation,lifeRegen * elapsedTime,
+manaOverStorageLimit,1.000000,
+manaRegenEquation,(manaRegen + ((intelligence / 40) + (manaTotal / 750))) * elapsedTime,
+manaFeedRate,14.000000,
+healthOverStorageLimit,1.000000,
+manaDrainRate,1.000000,
+healthFeedRate,14.000000,
+templateName,database\Templates\HealthManaRegen.tpl,

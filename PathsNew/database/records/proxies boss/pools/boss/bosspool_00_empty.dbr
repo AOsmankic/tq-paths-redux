@@ -1,0 +1,6 @@
+spawnMin,1,
+championChance,0.000000,
+templateName,database\Templates\ProxyPool.tpl,
+spawnMax,1,
+championMin,0,
+championMax,0,

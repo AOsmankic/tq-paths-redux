@@ -1,0 +1,5 @@
+championMinEquation,(poolValue * 1.3),
+spawnMinEquation,(poolValue * 1.3),
+championMaxEquation,(poolValue * 1.3),
+templateName,database\Templates\ProxyPoolEquation.tpl,
+spawnMaxEquation,(poolValue * 1.3),

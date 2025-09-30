@@ -1,0 +1,6 @@
+particleEffectNames,Records\Effects\Earth\Dazzle_ImpactFX01.dbr,
+disturbanceRadius,0.000000,
+Class,FxPak,
+templateName,database\Templates\FxPak.tpl,
+cameraShakeDuration,0.000000,
+cameraShakeAmplitude,0.500000,

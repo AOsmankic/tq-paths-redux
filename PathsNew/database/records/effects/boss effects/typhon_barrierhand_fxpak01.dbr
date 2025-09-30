@@ -1,0 +1,4 @@
+particleEffectNames,Records\Effects\Boss Effects\Typhon_BarrierHand_Summon_FX.dbr,
+meshEffectNames,Records\Effects\Boss Effects\Typhon_BarrierHand_FXMesh.dbr,
+Class,FxPak,
+templateName,database\Templates\FxPak.tpl,

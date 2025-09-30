@@ -1,0 +1,4 @@
+ActorName,Effects_Shrine_Spray02,
+Class,EffectEntity,
+templateName,database\Templates\Effect.tpl,
+effectFile,Effects\ObjectEffects\ShrineSpray02.pfx,

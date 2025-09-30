@@ -1,0 +1,8 @@
+weight3,10,
+championChance,0.000000,
+name3,Records\Creature\Monster\RumorMonsters\Greece\JG3_SatyrBrute_10.dbr,
+spawnMin,1,
+championMin,0,
+spawnMax,1,
+templateName,database\Templates\ProxyPool.tpl,
+championMax,0,

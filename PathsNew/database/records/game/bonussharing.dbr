@@ -1,0 +1,5 @@
+PassiveGold,amountOfGold * (1 / evaluatingPartyMemberCount),
+ActiveGold,amountOfGold * (1 / evaluatingPartyMemberCount),
+PassiveExperience,amountOfExperience * (1 + ((evaluatingPartyMemberCount - 1) / 15)),
+templateName,database\Templates\BonusSharing.tpl,
+ActiveExperience,amountOfExperience * (1 + ((evaluatingPartyMemberCount - 1) / 15)),

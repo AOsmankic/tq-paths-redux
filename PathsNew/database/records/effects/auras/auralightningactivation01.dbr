@@ -1,0 +1,4 @@
+ActorName,Effects_Aura_Lightning_Activation01,
+Class,EffectEntity,
+templateName,database\Templates\Effect.tpl,
+effectFile,Records\Effects\Auras\AuraLightningActivation01.dbr,

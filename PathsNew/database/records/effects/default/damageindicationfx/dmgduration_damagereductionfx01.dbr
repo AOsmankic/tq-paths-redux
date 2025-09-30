@@ -1,0 +1,6 @@
+ActorName,Effects_Projectiles_ShardIce01,
+boneList,R Hand;L Hand,
+Class,EffectEntity,
+templateName,database\Templates\Effect.tpl,
+effectFile,Effects\Default\DamageIndicationFX\DmgDuration_DamageReductionFX01.pfx,
+emitterType,BoneList,

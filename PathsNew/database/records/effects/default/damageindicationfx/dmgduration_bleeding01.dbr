@@ -1,0 +1,5 @@
+particleEffectNames,Records\Effects\Default\DamageIndicationFX\DmgDuration_BleedingFX01.dbr,
+FileDescription,Poison damage over time,
+particleEffectAttachPoints,HeadEffect,
+templateName,database\Templates\CharFxPak.tpl,
+startSound,Records\Sounds\SoundPak\Spells\Hunting\PunctureHitLayerPak.dbr,
