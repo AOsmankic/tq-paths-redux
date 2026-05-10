@@ -1,0 +1,5 @@
+particleEffectNames,records\xpack\effects\particles\dmgduration_lightningfx_litefx.dbr,
+useTintColor,0,
+particleEffectAttachPoints,HeadEffect,
+templateName,database\Templates\CharFxPak.tpl,
+startSound,Records\sounds\soundpak\spells\storm\electricburstpak.dbr,

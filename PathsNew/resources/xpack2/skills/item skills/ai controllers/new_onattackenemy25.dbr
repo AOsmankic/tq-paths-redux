@@ -1,0 +1,6 @@
+FileDescription,CHANGED to 25%,
+triggerType,AttackEnemy,
+targetType,Enemy,
+templateName,database\Templates\SkillAutoCastController.tpl,
+chanceToRun,25,
+autoTargetRadius,15.000000,

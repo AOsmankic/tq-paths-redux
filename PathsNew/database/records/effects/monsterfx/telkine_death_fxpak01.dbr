@@ -1,0 +1,4 @@
+particleEffectNames,Records\Effects\MonsterFX\Telkine_Death_Implode01.dbr,
+meshEffectNames,Records\Effects\MonsterFX\Telkine_Death_VerticalBlast01.dbr,
+Class,FxPak,
+templateName,database\Templates\FxPak.tpl,

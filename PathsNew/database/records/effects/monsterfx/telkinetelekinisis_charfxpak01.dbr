@@ -1,0 +1,4 @@
+particleEffectNames,Records\Effects\Boss Effects\Ormenos_Telekenesis_FX.dbr,
+useTintColor,0,
+particleEffectAttachPoints,SpecialHit01,
+templateName,database\Templates\CharFxPak.tpl,

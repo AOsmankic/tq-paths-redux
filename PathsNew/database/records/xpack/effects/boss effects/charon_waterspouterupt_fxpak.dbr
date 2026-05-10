@@ -1,0 +1,7 @@
+particleEffectNames,Records\XPack\Effects\Particles\SkillEffects\BossSkillFX\Charon_WaterSpoutErupt_FX.dbr,
+disturbanceRadius,0.000000,
+Class,FxPak,
+templateName,database\Templates\FxPak.tpl,
+cameraShakeDuration,6.000000,
+cameraShakeAmplitude,0.500000,
+meshEffectNames,Records\XPack\Effects\Meshes\SkillEffects\BossSkillFX\CharonSpout_FXMesh.dbr,

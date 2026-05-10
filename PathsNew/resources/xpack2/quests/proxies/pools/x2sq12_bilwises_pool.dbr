@@ -1,0 +1,8 @@
+proxyPoolEquation,records\xpack2\quests\proxies\proxypoolequation_quest.dbr,
+name1,records\xpack2\creatures\monster\bilwis\x2sq12_bully_bilwis_45.dbr,
+spawnMin,4,
+championMin,0,
+spawnMax,6,
+templateName,database\Templates\ProxyPool.tpl,
+weight1,40,
+championMax,0,

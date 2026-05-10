@@ -1,0 +1,7 @@
+minPlayerLevelEquationEpic,30 * 1,
+maxPlayerLevelEquationEpic,40 * 1,
+templateName,database\Templates\ProxyLimits.tpl,
+minPlayerLevelEquationLegendary,51 * 1,
+maxPlayerLevelEquationLegendary,56 * 1,
+maxPlayerLevelEquationNormal,15 * 1,
+minPlayerLevelEquationNormal,1 * 1,

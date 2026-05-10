@@ -1,0 +1,6 @@
+ActorName,FireMastery_FlameStrike,
+FileDescription,fire enchant + burn dot,
+Class,Skill_BuffRadiusToggled,
+templateName,database\Templates\Skill_BuffRadiusToggled.tpl,
+instantCast,1,
+buffSkillName,Records\XPack\Skills\MonsterSkills\Buffs and Healing\Hero_BurnEnchantmentBuff.dbr,

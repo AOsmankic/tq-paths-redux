@@ -1,0 +1,5 @@
+FileDescription,-- ADDED,
+Class,Skill_BuffRadius,
+templateName,database\Templates\Skill_BuffRadius.tpl,
+instantCast,0,
+buffSkillName,records\XPack4\Skills\Neidan\weakestchakrabuff.dbr,

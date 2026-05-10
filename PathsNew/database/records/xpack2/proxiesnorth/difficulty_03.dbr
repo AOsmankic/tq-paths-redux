@@ -1,0 +1,4 @@
+difficultyEquation,(averagePlayerLevel * 5.5) * (1 + (numberOfPlayers / 10)),
+championDifficultyEquation,availableChampionDifficulty * (0.5 * ((numberOfPlayers / 10) + 1)),
+templateName,database\Templates\ProxyEquation.tpl,
+characterDifficultyEquation,characterLevel * 1,

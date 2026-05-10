@@ -1,0 +1,8 @@
+startSound,Records\Sounds\SoundPak\Spells\Earth\FireBurstBigPak.dbr,
+particleEffectAttachPoints,HeadEffect,
+colorRed,100.000000,
+colorBlue,200.000000,
+colorGreen,150.000000,
+FileDescription,Fire damage over time,
+templateName,database\Templates\CharFxPak.tpl,
+particleEffectNames,Records\Effects\Default\DamageIndicationFX\DmgDuration_BurnFX01.dbr,

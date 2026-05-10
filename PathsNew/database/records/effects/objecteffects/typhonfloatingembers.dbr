@@ -1,0 +1,6 @@
+ActorName,Effects_Shrine_Splash01,
+boneList,Bone_R_Weapon;Bone_L_Weapon,
+Class,EffectEntity,
+templateName,database\Templates\Effect.tpl,
+Anchored,0,
+effectFile,Effects\ObjectEffects\TyphonFloatingEmbers.pfx,

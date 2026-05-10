@@ -1,0 +1,5 @@
+disturbanceRadius,2.000000,
+Class,FxMesh,
+templateName,database\Templates\FxMesh.tpl,
+meshName,XPack\Effects\Meshes\SkillEffects\MonsterSkillFX\BoneScourgeRibSouls.msh,
+speed,1.000000,

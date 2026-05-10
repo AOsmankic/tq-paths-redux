@@ -1,0 +1,8 @@
+mesh,Effects\Projectiles\ProjectileMesh01.msh,
+Class,Puppet,
+scale,1.000000,
+fadeOutTime,0.500000,
+fadeInTime,0.500000,
+templateName,database\Templates\Puppet.tpl,
+actorRadius,0.000000,
+actorHeight,0.000000,

@@ -1,0 +1,4 @@
+particleEffectNames,Records\Effects\Hunting\StudyPrey_EyeFX01.dbr,
+FileDescription,Poison damage over time,
+Class,FxPak,
+templateName,database\Templates\FxPak.tpl,

@@ -1,0 +1,7 @@
+disturbanceRadius,2.000000,
+Class,FxMesh,
+templateName,database\Templates\FxMesh.tpl,
+meshName,Effects\Default\DamageIndicationFX\ANM\343_Poison_Skull_Idle.anm,
+speed,1.000000,
+fadeOutTime,0.100000,
+fadeInTime,0.100000,

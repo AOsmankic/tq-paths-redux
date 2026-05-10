@@ -1,0 +1,4 @@
+activateSound,Records\Sounds\SoundPak\Player\PlayerTeleportOutgoingPak.dbr,
+Class,FxPak,
+templateName,database\Templates\FxPak.tpl,
+particleEffectNames,Records\Effects\Default\343_Teleport_FX.dbr,

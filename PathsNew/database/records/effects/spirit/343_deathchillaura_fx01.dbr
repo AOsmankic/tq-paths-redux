@@ -1,0 +1,8 @@
+Anchored,0,
+effectFile,Effects\Spirit\343_DeathchillAura.pfx,
+boneList,Bone_R_Weapon;Bone_L_Weapon,
+emitterType,Standard,
+Class,EffectEntity,
+localOrientFix,1,
+templateName,database\Templates\Effect.tpl,
+ActorName,Effects_Aura_Perseverance01,

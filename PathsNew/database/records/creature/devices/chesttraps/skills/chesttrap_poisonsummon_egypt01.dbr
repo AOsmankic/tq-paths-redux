@@ -1,0 +1,5 @@
+timeToLive,10.000000,
+monsterName,Records\Creature\Devices\ChestTraps\Trap_Poison_Egypt01.dbr,
+Class,FixedItemSkill_SpawnMonster,
+templateName,database\Templates\FixedItemSkill_SpawnMonster.tpl,
+skillWarningSound,Records\Sounds\SoundPak\Decorations\SarcophagiTrapSpringPak.dbr,

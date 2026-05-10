@@ -1,0 +1,4 @@
+FileDescription,CHANGED (is now always the highest level version),
+monsterName,records\xpack3\creatures\monster\bosses\boss_firstdisciple_39.dbr,
+Class,FixedItemSkill_SpawnMonster,
+templateName,database\Templates\FixedItemSkill_SpawnMonster.tpl,

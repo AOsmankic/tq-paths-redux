@@ -1,0 +1,6 @@
+particleEffectNames,Records\Effects\Earth\CyclopsSpawnFX.dbr,
+disturbanceRadius,0.000000,
+Class,FxPak,
+templateName,database\Templates\FxPak.tpl,
+cameraShakeDuration,3.000000,
+cameraShakeAmplitude,5.000000,

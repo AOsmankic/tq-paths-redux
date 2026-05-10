@@ -1,0 +1,7 @@
+actorHeight,0.000000,
+baseTexture,System\Textures\purple.tex,
+Class,SkillLocation,
+templateName,database\Templates\SkillLocation.tpl,
+scale,1.000000,
+mesh,System\Meshes\Sphere.msh,
+actorRadius,0.000000,

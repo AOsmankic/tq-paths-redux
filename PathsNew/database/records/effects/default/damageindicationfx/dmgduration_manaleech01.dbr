@@ -1,0 +1,4 @@
+particleEffectNames,Records\Effects\Default\DamageIndicationFX\DmgDuration_ManaLeechFX01.dbr,
+FileDescription,Mana Leech/Burn,
+templateName,database\Templates\CharFxPak.tpl,
+startSound,Records\Sounds\SoundPak\Spells\Spirit\LifeDrainCastPak.dbr,

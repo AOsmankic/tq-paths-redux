@@ -1,0 +1,6 @@
+height,0.500000,
+texture,XPack\Effects\Decals\PlayerFootprintBMP.tex,
+width,0.500000,
+Class,DecalType,
+templateName,database\Templates\DecalType.tpl,
+shader,Shaders\Effects\DecalBump.ssh,

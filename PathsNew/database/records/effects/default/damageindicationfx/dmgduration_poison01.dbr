@@ -1,0 +1,6 @@
+particleEffectNames,Records\Effects\Default\DamageIndicationFX\DmgDuration_PoisonFX01.dbr,
+FileDescription,Poison damage over time,
+meshEffectNames,Records\Effects\Default\DamageIndicationFX\343_DmgDuration_PoisonFXMesh01.dbr,
+particleEffectAttachPoints,HeadEffect,
+templateName,database\Templates\CharFxPak.tpl,
+startSound,Records\Sounds\SoundPak\Spells\Rogue\PoisonBurstPak.dbr,

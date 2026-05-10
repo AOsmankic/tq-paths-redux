@@ -1,0 +1,5 @@
+FileDescription,Aura - +5% Attack Speed per level / +50% Total Resist,
+Class,Skill_BuffRadius,
+templateName,database\Templates\Skill_BuffRadius.tpl,
+instantCast,0,
+buffSkillName,Records\XPack\Skills\MonsterSkills\Buffs and Healing\Hero_BuffRadius_FrenzyBuff.dbr,

@@ -1,0 +1,4 @@
+particleEffectNames,Records\Effects\Nature\Renewal_Sparks01.dbr,
+meshEffectNames,Records\Effects\Nature\Renewal_Vertical_Blast01.dbr,
+Class,FxPak,
+templateName,database\Templates\FxPak.tpl,

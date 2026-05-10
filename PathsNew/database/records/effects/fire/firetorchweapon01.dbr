@@ -1,0 +1,4 @@
+ActorName,Effects_Fire_Torch_Weapon01,
+Class,EffectEntity,
+templateName,database\Templates\Effect.tpl,
+effectFile,Effects\Fire\Fire_Torch_Weapon01.pfx,

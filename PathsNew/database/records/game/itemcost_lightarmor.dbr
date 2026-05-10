@@ -1,0 +1,7 @@
+upperBodyStrengthEquation,5+((itemLevel-1)*5),
+shieldCostEquation,((((((damageAvgBase + shieldBlockDefense) + (shieldBlockChance * 10))  / 15) ^ 3) - 100) + (itemPrefixCost + itemSuffixCost)) * (1 + ((totalAttCount - 1) * .5)),
+forearmStrengthEquation,5+((itemLevel-1)*5),
+templateName,database\Templates\ItemCost.tpl,
+lowerBodyStrengthEquation,5+((itemLevel-1)*5),
+armorCostEquation,((((defenseAttrArmor * 2) ^ 2.05) +50) + (itemPrefixCost + itemSuffixCost)) * (1 + (totalAttCount * .6)),
+headStrengthEquation,5+((itemLevel-1)*5),

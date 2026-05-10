@@ -1,0 +1,4 @@
+ActorName,HuntingMastery_Sprint,
+Class,Skill_BuffOther,
+templateName,database\Templates\Skill_BuffOther.tpl,
+buffSkillName,Records\Skills\warfare\stamina_Buff.dbr,

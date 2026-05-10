@@ -1,0 +1,6 @@
+disturbanceRadius,2.000000,
+Class,FxPak,
+templateName,database\Templates\FxPak.tpl,
+cameraShakeDuration,0.000000,
+cameraShakeAmplitude,0.500000,
+meshEffectNames,Records\XPack\Effects\Meshes\SkillEffects\MonsterSkillFX\Odontotyrranus_StoneformStone_FXMesh.dbr,

@@ -1,0 +1,4 @@
+ActorName,Effects_Ghost_Impact_Hit,
+Class,EffectEntity,
+templateName,database\Templates\Effect.tpl,
+effectFile,Effects\MonsterFX\Ghost_Impact_Hit01.pfx,

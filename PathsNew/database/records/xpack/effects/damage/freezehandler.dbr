@@ -1,0 +1,7 @@
+freezeSound,Records\XPack\Sounds\SoundPak\Skills\IceCube_Freeze.dbr,
+shatterSound,Records\XPack\Sounds\SoundPak\Skills\IceCube_Shatter.dbr,
+thawSound,Records\XPack\Sounds\SoundPak\Skills\IceCube_UnFreeze.dbr,
+templateName,database\Templates\SpecialCharHandler_Freeze.tpl,
+icyEffectName,XPack\Effects\Textures\Icy.tex,
+iceCubeName,Records\XPack\Effects\Meshes\IceChunk.dbr,
+handlerType,Freeze,

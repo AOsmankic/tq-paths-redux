@@ -1,0 +1,6 @@
+particleEffectNames,Records\XPack\Effects\Particles\Environment\HPWall_Explosion01FX.dbr,
+disturbanceRadius,30.000000,
+Class,FxPak,
+templateName,database\Templates\FXpak.tpl,
+cameraShakeDuration,0.000000,
+cameraShakeAmplitude,0.500000,
